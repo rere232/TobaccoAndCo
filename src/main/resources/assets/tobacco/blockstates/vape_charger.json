@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "tobacco:block/vape_charger"
+    },
+    "active=true,facing=north": {
+      "model": "tobacco:block/vape_charger_on"
+    },
+    "active=false,facing=east": {
+      "model": "tobacco:block/vape_charger",
+      "y": 90
+    },
+    "active=true,facing=east": {
+      "model": "tobacco:block/vape_charger_on",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "tobacco:block/vape_charger",
+      "y": 180
+    },
+    "active=true,facing=south": {
+      "model": "tobacco:block/vape_charger_on",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "tobacco:block/vape_charger",
+      "y": 270
+    },
+    "active=true,facing=west": {
+      "model": "tobacco:block/vape_charger_on",
+      "y": 270
+    }
+  }
+}

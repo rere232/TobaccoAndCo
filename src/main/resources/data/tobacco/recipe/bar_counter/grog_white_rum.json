@@ -1,0 +1,32 @@
+{
+  "type": "tobacco:station",
+  "station": "bar_counter",
+  "inputs": [
+    {
+      "item": "tobacco:white_rum"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:water"
+        }
+      }
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:shaker"
+    }
+  ],
+  "result": {
+    "id": "tobacco:grog",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

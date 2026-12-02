@@ -1,0 +1,21 @@
+{
+  "type": "tobacco:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.05
+    }
+  ],
+  "item": "tobacco:oriental_seeds",
+  "min": 1,
+  "max": 1
+}

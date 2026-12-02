@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:loose_snus",
+    "tobacco:portion_snus",
+    "tobacco:nicopod_4mg",
+    "tobacco:nicopod_8mg",
+    "tobacco:nicopod_16mg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:processing",
+  "machine": "extraction_still",
+  "inputs": [
+    {
+      "item": "tobacco:chopped_tobacco",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:nicotine_vial",
+        "count": 1
+      }
+    }
+  ],
+  "time": 400,
+  "water": 1000
+}

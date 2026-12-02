@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.t3",
+  "icon": "tobacco:cigarette_machine",
+  "category": "tobacco:tobacco",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t3.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t3.p2"
+    }
+  ],
+  "advancement": "tobacco:secret_plans"
+}

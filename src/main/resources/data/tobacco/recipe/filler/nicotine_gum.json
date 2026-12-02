@@ -1,0 +1,24 @@
+{
+  "type": "tobacco:processing",
+  "machine": "filler",
+  "inputs": [
+    {
+      "item": "tobacco:nicotine_vial"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:nicotine_gum",
+        "count": 8
+      }
+    }
+  ],
+  "time": 200
+}

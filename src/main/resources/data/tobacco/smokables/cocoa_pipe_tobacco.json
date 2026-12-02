@@ -1,0 +1,13 @@
+{
+  "item": "tobacco:cocoa_pipe_tobacco",
+  "family": "pipe",
+  "nicotine": 0,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ]
+}

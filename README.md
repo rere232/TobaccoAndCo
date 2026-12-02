@@ -1,25 +1,65 @@
+# Tabac & Co (`tobacco`) — NeoForge 1.21.1
 
-Installation information
-=======
+Implementation of *Cahier des charges — Mod Minecraft « Tabac & Co »*: the tobacco branch (sections 2–11) and the alcohol branch (sections 12–17).
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+## Content
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+| Area | What is in the mod |
+| --- | --- |
+| Agriculture | 7 tobacco varieties (Virginia, Burley, Oriental, Criollo, Rustica, Crimson in the Nether, Chorus in the End), 8 growth stages, topping, cold/snow rules, seed grades (yield / nicotine / aroma) read with a magnifier or Jade, hybrids. Barley, hops and grapes on trellises, rice under water, agave on sand, juniper, wormwood, anise, mint, cherries. Wild plants in the world. |
+| Processing | Drying rack, drying shed, fermentation barrel (biome bonus), mortar, chopper, flavor infuser, snus press, cigarette machine, packager, extraction still, filler, humidor, salt pan; press, wooden / steel vats, germinator, brew kettle, pot still (cut mini-game), distillation column, bottler, aging barrels (5 woods, age while unloaded), wine cellar, beer tap, keg, liquid tank. |
+| Workstations | Rolling table, cigar table (mold), pipe workshop, electronics bench, bar counter (shaker). |
+| Energy | Every powered machine uses standard NeoForge FE (works with any FE mod); combustion generator, battery, copper cable. Redstone mode, configurable faces, speed / efficiency modules, pause without power. Items and water through standard capabilities (hoppers, pipes). |
+| Products | All 30 tobacco products (cigarettes, cigars, pipes and flavoured tobacco, hookah and molasses, snus, nicopods, snuff, chew, e-cigarette, puff, patch, gum), packs and cases; 38 drinks + soft drinks, served in bottles, mugs, glasses, shots, kegs and canteens. Quality C/B/A/S everywhere. |
+| Systems | Nicotine gauge, tolerance, 4 dependency stages, withdrawal, cravings, lung health tiers (cough heard by mobs, air, sprint, hearts), quitting with patches / gums / mint tea, relapse, "Poumons neufs". Blood alcohol with 6 drunkenness stages, coma, hangover, liver health, alcohol dependency, "Foie d'acier", cigar + whisky Gentleman bonus. 18 custom effects (Concentration, Calm, Clarity, Courage, Warmth, Glow, Conviviality...). |
+| World | 4 villager professions (planter, tobacconist, winemaker, tavern keeper), cleric notebooks, wandering trader. Village tobacco farms, hookah lounges, taverns and vineyards; smokehouse, ruined factory with broken machines to repair, smugglers' boat, crimson plantation, distillery, vaulted cellar, pirate wreck. Loot in vanilla chests, piglin barter with the gold-banded cigar, pillager captain cigar, wolves and foxes flee thick smoke, calm bees (pipe or smoker). |
+| Progression | 54 advancements (tobacco tab + "Cave" branch) with recipe unlocks per tier. |
+| Client | Nicotine leaves + stage icon, alcohol gauge, withdrawal vignette, drunk camera sway and stumbling, coma blackout, products on the face in third person, hookah hoses, craving glow on items, warning screen. |
+| Config | Every option of sections 10 and 17 (server + client). Commands `/tobacco stats|set|reset`. |
+| Animated models | GeckoLib (required): every consumable has a Blockbench model and a use animation. |
+| Compat | JEI (all station / machine recipes), Jade (machine progress, energy, water, seed grades), Curios (mouth / case slots), Farmer's Delight, Serene Seasons, Patchouli guide "Almanach du planteur". |
+| Languages | French, English, German. |
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+Product balance is data: `data/tobacco/smokables/*.json` and `data/tobacco/drinks/*.json`. Recipes use two custom types, `tobacco:station` and `tobacco:processing`.
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+### Deviations from the spec
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+- Salt comes from a **salt pan** block (water evaporating in the sun) rather than a vanilla cauldron.
+- The drying shed is a single block (32-leaf batches, sun or FE, +1 quality) instead of a 3×3×4 multiblock.
+- The crimson plantation is a small standalone Nether structure, not a bastion annex; bastion chests also get crimson seeds.
+- "Incendiaire" counts fires started by butts (50) rather than burnt blocks.
+- Create rotation for the chopper and the Fabric port are not done.
+- Sounds reuse vanilla sound files through `sounds.json`; replace them with real recordings by editing it.
+
+## Development
+
+```
+./gradlew build              # jar in build/libs
+./gradlew runClient          # JEI included at dev runtime
+./gradlew runGameTestServer  # 14 GameTests: assets, balance data, structures, advancements, harvest, drying,
+                             # recipes, fermentation, FE machines, pot still cut, brewing chain, nicotine, withdrawal, alcohol, aging
+```
+
+Requires JDK 21. Everything under `src/main/resources` is generated by the scripts in `tools/` from `tools/content.py` (ids, names, colours):
+
+```
+python tools/gen_textures.py   src/main/resources   # procedural 16x16 art (replace freely)
+python tools/gen_geo_textures.py src/main/resources  # atlases of the animated consumables
+python tools/gen_data.py       src/main/resources   # models, blockstates, loot, tags, sounds, lang
+python tools/gen_recipes.py    src/main/resources
+python tools/gen_balance.py    src/main/resources
+python tools/gen_progression.py src/main/resources
+python tools/gen_world.py      src/main/resources
+python tools/gen_structures.py src/main/resources
+python tools/gen_compat.py     src/main/resources
+```
+
+Models with real geometry are made in Blockbench; `tools/models/<name>.bbmodel` is the editable project and `tools/models/<name>.json` its Java Block export, wired in by `gen_data.py`:
+
+- Machines: pot still, distillation column, brew kettle, combustion generator, cigarette machine, screw press, chopper, fermentation barrel, wooden vat, humidor, beer tap, drying shed, steel vat, extraction still, hydraulic press, aging barrel (one geometry, 5 woods). Each gets facing rotation and an `_on` variant with the lit front texture.
+- Blocks: drying rack, rolling table (also the cigar table), hookah, keg.
+- Consumables (GeckoLib, `tools/models/geo/<family>.bbmodel`): one animated model per family, each with a looping `use` animation played while the item is being used, timed to its use duration:
+  `cigarette` (2 puffs, ash grows and falls), `cigar` (slow puffs, ash lengthens), `pipe` (glowing tobacco, smoke puffs), `tin` (loose snus, nicopods: lid opens, a portion comes out), `snus_pouch`, `snuff_box` (lid opens, a pinch rises), `chew` (flap opens, plug comes out), `vape` and `puff` (LED lights, vapour cloud), `patch` (backing peels off), `gum` (a pellet pops out of the blister), and the drink vessels `bottle` (cork pops, drinking, level drops), `mug`, `wine_glass` (swirl, sip), `shot_glass`.
+  Every item has its own texture on a shared 64x64 material atlas (`tools/gen_geo_textures.py`), with a glow mask for embers and LEDs. In hand the GeckoLib model is used; inventories, item frames and dropped items keep the flat sprite.
+
+After editing a model in Blockbench, re-export its JSON into `tools/models/` and run `gen_data.py`.

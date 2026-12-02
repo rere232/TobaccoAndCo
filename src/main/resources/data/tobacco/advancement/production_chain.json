@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:packager"
+    },
+    "title": {
+      "translate": "advancements.tobacco.production_chain.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.production_chain.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "production_chain"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:secret_plans",
+  "rewards": {
+    "experience": 200
+  }
+}

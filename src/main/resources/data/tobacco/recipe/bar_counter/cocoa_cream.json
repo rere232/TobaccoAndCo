@@ -1,0 +1,29 @@
+{
+  "type": "tobacco:station",
+  "station": "bar_counter",
+  "inputs": [
+    {
+      "item": "tobacco:vodka"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:shaker"
+    }
+  ],
+  "result": {
+    "id": "tobacco:cocoa_cream",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

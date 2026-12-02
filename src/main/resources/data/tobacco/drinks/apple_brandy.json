@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:apple_brandy",
+  "family": "brandy",
+  "alcohol": 17,
+  "effects": [
+    {
+      "effect": "tobacco:warmth",
+      "duration": 60,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

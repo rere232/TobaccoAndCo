@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "tobacco:blocks/drying_shed",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:drying_shed"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

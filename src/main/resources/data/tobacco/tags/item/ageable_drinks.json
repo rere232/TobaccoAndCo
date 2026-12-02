@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:red_wine",
+    "tobacco:white_wine",
+    "tobacco:rose_wine",
+    "tobacco:sparkling_wine",
+    "tobacco:mulled_wine",
+    "tobacco:grand_cru",
+    "tobacco:vodka",
+    "tobacco:whisky",
+    "tobacco:single_malt",
+    "tobacco:white_rum",
+    "tobacco:aged_rum",
+    "tobacco:gin",
+    "tobacco:tequila",
+    "tobacco:kirsch",
+    "tobacco:apple_brandy",
+    "tobacco:marc_brandy",
+    "tobacco:absinthe",
+    "tobacco:pastis",
+    "tobacco:fire_water"
+  ]
+}

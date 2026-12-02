@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.t1",
+  "icon": "tobacco:rolled_cigarette",
+  "category": "tobacco:tobacco",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t1.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t1.p2"
+    }
+  ],
+  "advancement": "tobacco:green_thumb"
+}

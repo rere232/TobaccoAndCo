@@ -1,0 +1,20 @@
+{
+  "type": "tobacco:processing",
+  "machine": "drying_shed",
+  "inputs": [
+    {
+      "item": "tobacco:green_tobacco_leaf",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:dried_tobacco_leaf",
+        "count": 8
+      }
+    }
+  ],
+  "time": 3000,
+  "copy_components": true
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "tobacco:block/rice_stage0"
+    },
+    "age=1": {
+      "model": "tobacco:block/rice_stage1"
+    },
+    "age=2": {
+      "model": "tobacco:block/rice_stage2"
+    },
+    "age=3": {
+      "model": "tobacco:block/rice_stage3"
+    },
+    "age=4": {
+      "model": "tobacco:block/rice_stage4"
+    },
+    "age=5": {
+      "model": "tobacco:block/rice_stage5"
+    },
+    "age=6": {
+      "model": "tobacco:block/rice_stage6"
+    },
+    "age=7": {
+      "model": "tobacco:block/rice_stage7"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:mojito",
+    "tobacco:gin_tonic",
+    "tobacco:grog",
+    "tobacco:sailors_coffee"
+  ]
+}

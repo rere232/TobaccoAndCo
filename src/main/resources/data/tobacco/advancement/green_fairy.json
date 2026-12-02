@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:absinthe"
+    },
+    "title": {
+      "translate": "advancements.tobacco.green_fairy.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.green_fairy.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "green_fairy"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:heart_of_run"
+}

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:vintage_cigar"
+    },
+    "title": {
+      "translate": "advancements.tobacco.vintage.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.vintage.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:vintage_cigar"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:chemist",
+  "rewards": {
+    "experience": 100
+  }
+}

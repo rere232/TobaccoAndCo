@@ -1,0 +1,33 @@
+{
+  "type": "tobacco:processing",
+  "machine": "brew_kettle",
+  "inputs": [
+    {
+      "item": "tobacco:rice",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:wort",
+        "count": 1,
+        "components": {
+          "tobacco:target": "tobacco:sake"
+        }
+      }
+    },
+    {
+      "item": {
+        "id": "tobacco:spent_grain",
+        "count": 1
+      },
+      "chance": 0.5
+    }
+  ],
+  "time": 600,
+  "water": 1000
+}

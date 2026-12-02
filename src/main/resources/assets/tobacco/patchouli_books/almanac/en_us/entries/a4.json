@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.a4",
+  "icon": "tobacco:distillation_column",
+  "category": "tobacco:alcohol",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a4.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a4.p2"
+    }
+  ],
+  "advancement": "tobacco:heart_of_run"
+}

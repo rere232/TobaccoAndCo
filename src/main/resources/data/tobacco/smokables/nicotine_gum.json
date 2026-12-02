@@ -1,0 +1,7 @@
+{
+  "item": "tobacco:nicotine_gum",
+  "family": "quit_aid",
+  "nicotine": 5,
+  "relief": 300,
+  "clean_aid": true
+}

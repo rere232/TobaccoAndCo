@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:golden_mug"
+    },
+    "title": {
+      "translate": "advancements.tobacco.connoisseur.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.connoisseur.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "connoisseur"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:mixologist",
+  "rewards": {
+    "loot": [
+      "tobacco:rewards/connoisseur"
+    ]
+  }
+}

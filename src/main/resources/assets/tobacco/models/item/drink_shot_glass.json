@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tobacco:item/drink_shot_glass",
+    "layer1": "tobacco:item/drink_shot_glass_liquid"
+  }
+}

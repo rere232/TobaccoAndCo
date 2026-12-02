@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:chorus_cigar"
+    },
+    "title": {
+      "translate": "advancements.tobacco.beyond.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.beyond.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "beyond"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:hellfire"
+}

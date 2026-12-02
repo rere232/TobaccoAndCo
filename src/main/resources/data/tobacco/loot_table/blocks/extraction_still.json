@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "tobacco:blocks/extraction_still",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:extraction_still"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

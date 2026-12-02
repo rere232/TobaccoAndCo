@@ -1,0 +1,20 @@
+{
+  "item": "tobacco:menthol_snuff",
+  "family": "snuff",
+  "nicotine": 6,
+  "effects": [
+    {
+      "effect": "tobacco:clarity",
+      "duration": 60,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:warmth",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "sneeze"
+  ]
+}

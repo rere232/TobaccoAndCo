@@ -1,0 +1,36 @@
+{
+  "type": "tobacco:station",
+  "station": "cigar_table",
+  "inputs": [
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:fermented_tobacco_leaf",
+      "components": {
+        "tobacco:variety": "criollo",
+        "tobacco:quality": "s"
+      },
+      "count": 3
+    },
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:fermented_tobacco_leaf",
+      "components": {
+        "tobacco:variety": "criollo"
+      }
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:cigar_mold"
+    }
+  ],
+  "result": {
+    "id": "tobacco:unaged_cigar",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

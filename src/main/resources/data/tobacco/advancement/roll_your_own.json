@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:rolled_cigarette"
+    },
+    "title": {
+      "translate": "advancements.tobacco.roll_your_own.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.roll_your_own.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:rolled_cigarette"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:it_dries"
+}

@@ -1,0 +1,31 @@
+{
+  "type": "tobacco:processing",
+  "machine": "cigarette_machine",
+  "inputs": [
+    {
+      "item": "tobacco:chopped_tobacco",
+      "count": 2
+    },
+    {
+      "item": "tobacco:rolling_paper",
+      "count": 4
+    },
+    {
+      "item": "tobacco:filter",
+      "count": 4
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:slim_cigarette",
+        "count": 20
+      }
+    }
+  ],
+  "time": 220,
+  "copy_components": true
+}

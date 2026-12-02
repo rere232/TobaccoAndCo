@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:bidi",
+  "family": "cigarette",
+  "nicotine": 7,
+  "harm": 3,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:speed",
+      "duration": 40,
+      "amplifier": 0
+    }
+  ]
+}

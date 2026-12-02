@@ -1,0 +1,16 @@
+{
+  "values": {
+    "tobacco:tobacco_stalk": {
+      "burn_time": 100
+    },
+    "tobacco:hookah_charcoal": {
+      "burn_time": 1600
+    },
+    "tobacco:spent_grain": {
+      "burn_time": 50
+    },
+    "tobacco:marc": {
+      "burn_time": 50
+    }
+  }
+}

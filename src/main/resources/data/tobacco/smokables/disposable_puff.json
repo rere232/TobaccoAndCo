@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:disposable_puff",
+  "family": "vape",
+  "nicotine": 4,
+  "harm": 0.5,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 20,
+      "amplifier": 0
+    }
+  ]
+}

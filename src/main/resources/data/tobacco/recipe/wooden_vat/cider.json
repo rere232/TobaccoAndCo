@@ -1,0 +1,25 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "wooden_vat",
+    "steel_vat"
+  ],
+  "inputs": [
+    {
+      "item": "tobacco:apple_juice"
+    },
+    {
+      "item": "tobacco:yeast"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:cider",
+        "count": 1
+      }
+    }
+  ],
+  "time": 48000,
+  "copy_components": true
+}

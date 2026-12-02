@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:rolled_cigarette",
+    "tobacco:bidi",
+    "tobacco:unfiltered_cigarette",
+    "tobacco:factory_cigarette",
+    "tobacco:menthol_cigarette",
+    "tobacco:slim_cigarette",
+    "tobacco:crimson_cigarette"
+  ]
+}

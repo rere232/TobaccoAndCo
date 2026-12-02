@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:station",
+  "station": "rolling_table",
+  "inputs": [
+    {
+      "item": "tobacco:dried_tobacco_leaf"
+    },
+    {
+      "item": "minecraft:jungle_leaves"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:bidi",
+    "count": 3
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

@@ -1,0 +1,16 @@
+{
+  "name": "book.tobacco.almanac.t0",
+  "icon": "tobacco:virginia_seeds",
+  "category": "tobacco:tobacco",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t0.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t0.p2"
+    }
+  ]
+}

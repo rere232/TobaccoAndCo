@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:vodka",
+  "family": "spirit",
+  "alcohol": 18,
+  "effects": [
+    {
+      "effect": "tobacco:warmth",
+      "duration": 60,
+      "amplifier": 1
+    },
+    {
+      "effect": "tobacco:courage",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

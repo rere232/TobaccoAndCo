@@ -1,0 +1,22 @@
+{
+  "item": "tobacco:fire_water",
+  "family": "spirit",
+  "alcohol": 25,
+  "effects": [
+    {
+      "effect": "minecraft:fire_resistance",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:strength",
+      "duration": 120,
+      "amplifier": 1
+    }
+  ],
+  "flags": [
+    "spirit",
+    "fire_water"
+  ],
+  "nicotine": 0
+}

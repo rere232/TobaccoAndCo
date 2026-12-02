@@ -1,0 +1,15 @@
+{
+  "item": "tobacco:snuff",
+  "family": "snuff",
+  "nicotine": 6,
+  "effects": [
+    {
+      "effect": "tobacco:clarity",
+      "duration": 30,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "sneeze"
+  ]
+}

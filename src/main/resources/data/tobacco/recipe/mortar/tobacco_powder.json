@@ -1,0 +1,19 @@
+{
+  "type": "tobacco:processing",
+  "machine": "mortar",
+  "inputs": [
+    {
+      "item": "tobacco:fermented_tobacco_leaf"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:tobacco_powder",
+        "count": 2
+      }
+    }
+  ],
+  "time": 100,
+  "copy_components": true
+}

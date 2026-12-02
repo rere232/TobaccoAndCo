@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:mint_molasses",
+  "family": "hookah",
+  "nicotine": 6,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "tobacco:clarity",
+      "duration": 30,
+      "amplifier": 0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:nicotine_patch"
+    },
+    "title": {
+      "translate": "advancements.tobacco.week_without.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.week_without.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "week_without"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:first_puff",
+  "rewards": {
+    "experience": 100
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "tobacco:processing",
+  "machine": "chopper",
+  "inputs": [
+    {
+      "item": "tobacco:fermented_tobacco_leaf"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:chopped_tobacco",
+        "count": 2
+      }
+    }
+  ],
+  "time": 100,
+  "copy_components": true
+}

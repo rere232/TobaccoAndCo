@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "tobacco:malt"
+  },
+  "result": {
+    "id": "tobacco:roasted_malt",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 600
+}

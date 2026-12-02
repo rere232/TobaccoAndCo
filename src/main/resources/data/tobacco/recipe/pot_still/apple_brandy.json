@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "pot_still",
+    "distillation_column"
+  ],
+  "inputs": [
+    {
+      "item": "tobacco:cider"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:apple_brandy",
+        "count": 1
+      }
+    }
+  ],
+  "time": 1200,
+  "copy_components": true
+}

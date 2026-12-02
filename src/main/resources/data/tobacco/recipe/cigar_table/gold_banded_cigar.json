@@ -1,0 +1,19 @@
+{
+  "type": "tobacco:station",
+  "station": "cigar_table",
+  "inputs": [
+    {
+      "item": "tobacco:classic_cigar"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:gold_banded_cigar",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

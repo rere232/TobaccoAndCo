@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:rose_wine",
+  "family": "wine",
+  "alcohol": 9,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:speed",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "wine"
+  ],
+  "nicotine": 0
+}

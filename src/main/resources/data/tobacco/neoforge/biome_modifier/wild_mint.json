@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#tobacco:mint_biomes",
+  "features": "tobacco:wild_mint",
+  "step": "vegetal_decoration"
+}

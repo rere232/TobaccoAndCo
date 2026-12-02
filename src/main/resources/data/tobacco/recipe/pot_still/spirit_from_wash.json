@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "pot_still",
+    "distillation_column"
+  ],
+  "inputs": [
+    {
+      "item": "tobacco:wash"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:vodka",
+        "count": 1
+      }
+    }
+  ],
+  "time": 1200,
+  "result_from_target": true
+}

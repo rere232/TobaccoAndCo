@@ -1,0 +1,19 @@
+{
+  "item": "tobacco:menthol_cigarette",
+  "family": "cigarette",
+  "nicotine": 10,
+  "harm": 2,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 90,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:water_breathing",
+      "duration": 15,
+      "amplifier": 0
+    }
+  ]
+}

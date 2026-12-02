@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:rolled_cigarette",
+    "tobacco:bidi",
+    "tobacco:unfiltered_cigarette",
+    "tobacco:factory_cigarette",
+    "tobacco:menthol_cigarette",
+    "tobacco:slim_cigarette",
+    "tobacco:cigarillo",
+    "tobacco:classic_cigar",
+    "tobacco:luxury_cigar",
+    "tobacco:vintage_cigar",
+    "tobacco:chorus_cigar",
+    "tobacco:crimson_cigarette",
+    "tobacco:loose_snus",
+    "tobacco:portion_snus",
+    "tobacco:nicopod_4mg",
+    "tobacco:nicopod_8mg",
+    "tobacco:nicopod_16mg",
+    "tobacco:snuff",
+    "tobacco:menthol_snuff",
+    "tobacco:chewing_tobacco",
+    "tobacco:e_cigarette",
+    "tobacco:disposable_puff",
+    "tobacco:nicotine_patch",
+    "tobacco:nicotine_gum",
+    "tobacco:bamboo_pipe",
+    "tobacco:wooden_pipe",
+    "tobacco:meerschaum_pipe"
+  ]
+}

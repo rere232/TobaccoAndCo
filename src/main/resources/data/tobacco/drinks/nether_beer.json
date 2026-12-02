@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:nether_beer",
+  "family": "beer",
+  "alcohol": 10,
+  "effects": [
+    {
+      "effect": "minecraft:fire_resistance",
+      "duration": 180,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:strength",
+      "duration": 180,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

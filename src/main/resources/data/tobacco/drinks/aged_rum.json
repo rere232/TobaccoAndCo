@@ -1,0 +1,22 @@
+{
+  "item": "tobacco:aged_rum",
+  "family": "spirit",
+  "alcohol": 18,
+  "effects": [
+    {
+      "effect": "minecraft:speed",
+      "duration": 180,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:dolphins_grace",
+      "duration": 180,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit",
+    "whisky_or_rum"
+  ],
+  "nicotine": 0
+}

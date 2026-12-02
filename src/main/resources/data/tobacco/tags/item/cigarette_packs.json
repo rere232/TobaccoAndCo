@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:cigarette_pack",
+    "tobacco:menthol_cigarette_pack",
+    "tobacco:slim_cigarette_pack"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "tobacco:processing",
+  "machine": "bottler",
+  "inputs": [
+    {
+      "item": "tobacco:white_wine"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "tobacco:yeast"
+    },
+    {
+      "item": "tobacco:cork"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:sparkling_wine",
+        "count": 1
+      }
+    }
+  ],
+  "time": 2400,
+  "copy_components": true
+}

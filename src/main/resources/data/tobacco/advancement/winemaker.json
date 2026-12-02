@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:red_grapes"
+    },
+    "title": {
+      "translate": "advancements.tobacco.winemaker.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.winemaker.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:red_grape_juice",
+              "tobacco:white_grape_juice"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:yeast_mother",
+  "rewards": {
+    "recipes": [
+      "tobacco:birch_aging_barrel",
+      "tobacco:brew_kettle",
+      "tobacco:cherry_aging_barrel",
+      "tobacco:dark_oak_aging_barrel",
+      "tobacco:germinator",
+      "tobacco:oak_aging_barrel",
+      "tobacco:pot_still",
+      "tobacco:wine_glass"
+    ]
+  }
+}

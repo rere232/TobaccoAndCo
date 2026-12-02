@@ -1,0 +1,20 @@
+{
+  "type": "tobacco:station",
+  "station": "pipe_workshop",
+  "inputs": [
+    {
+      "item": "minecraft:bamboo",
+      "count": 3
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:bamboo_pipe",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

@@ -1,0 +1,16 @@
+{
+  "item": "tobacco:berry_wine",
+  "family": "fermented",
+  "alcohol": 8,
+  "effects": [
+    {
+      "effect": "minecraft:saturation",
+      "duration": 2,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "wine"
+  ],
+  "nicotine": 0
+}

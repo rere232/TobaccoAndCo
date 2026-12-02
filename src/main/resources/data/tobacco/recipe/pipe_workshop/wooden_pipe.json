@@ -1,0 +1,20 @@
+{
+  "type": "tobacco:station",
+  "station": "pipe_workshop",
+  "inputs": [
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "item": "minecraft:stick",
+      "count": 2
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:wooden_pipe",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

@@ -1,0 +1,13 @@
+{
+  "item": "tobacco:berry_pipe_tobacco",
+  "family": "pipe",
+  "nicotine": 0,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:saturation",
+      "duration": 2,
+      "amplifier": 0
+    }
+  ]
+}

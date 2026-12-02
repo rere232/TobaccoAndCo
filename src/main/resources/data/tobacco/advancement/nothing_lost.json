@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:marc"
+    },
+    "title": {
+      "translate": "advancements.tobacco.nothing_lost.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.nothing_lost.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:marc_brandy"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:heart_of_run"
+}

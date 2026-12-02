@@ -1,0 +1,25 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "screw_press",
+    "hydraulic_press"
+  ],
+  "inputs": [
+    {
+      "item": "tobacco:cherries",
+      "count": 6
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:cherry_juice",
+        "count": 1
+      }
+    }
+  ],
+  "time": 160
+}

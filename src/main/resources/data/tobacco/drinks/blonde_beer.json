@@ -1,0 +1,13 @@
+{
+  "item": "tobacco:blonde_beer",
+  "family": "beer",
+  "alcohol": 6,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

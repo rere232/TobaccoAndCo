@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tobacco:block/electronics_bench"
+    },
+    "facing=east": {
+      "model": "tobacco:block/electronics_bench",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tobacco:block/electronics_bench",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tobacco:block/electronics_bench",
+      "y": 270
+    }
+  }
+}

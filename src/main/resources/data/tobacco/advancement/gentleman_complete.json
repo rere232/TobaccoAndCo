@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:luxury_cigar"
+    },
+    "title": {
+      "translate": "advancements.tobacco.gentleman_complete.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.gentleman_complete.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "gentleman_complete"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:single_malt"
+}

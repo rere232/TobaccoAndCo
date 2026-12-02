@@ -1,0 +1,136 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "builtin/entity",
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          1.5,
+          1
+        ],
+        "scale": [
+          0.45,
+          0.45,
+          0.45
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          1.5,
+          1
+        ],
+        "scale": [
+          0.45,
+          0.45,
+          0.45
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          -20,
+          0
+        ],
+        "translation": [
+          1,
+          2,
+          0
+        ],
+        "scale": [
+          0.45,
+          0.45,
+          0.45
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          20,
+          0
+        ],
+        "translation": [
+          1,
+          2,
+          0
+        ],
+        "scale": [
+          0.45,
+          0.45,
+          0.45
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          10,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "tobacco:item/drink_bottle",
+        "layer1": "tobacco:item/drink_bottle_liquid"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "tobacco:item/drink_bottle",
+        "layer1": "tobacco:item/drink_bottle_liquid"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "tobacco:item/drink_bottle",
+        "layer1": "tobacco:item/drink_bottle_liquid"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "tobacco:vessel": 0.25
+      },
+      "model": "tobacco:item/drink_vessel_mug"
+    },
+    {
+      "predicate": {
+        "tobacco:vessel": 0.5
+      },
+      "model": "tobacco:item/drink_vessel_wine_glass"
+    },
+    {
+      "predicate": {
+        "tobacco:vessel": 0.75
+      },
+      "model": "tobacco:item/drink_vessel_shot_glass"
+    }
+  ]
+}

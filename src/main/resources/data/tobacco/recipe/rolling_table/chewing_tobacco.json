@@ -1,0 +1,20 @@
+{
+  "type": "tobacco:station",
+  "station": "rolling_table",
+  "inputs": [
+    {
+      "item": "tobacco:dried_tobacco_leaf",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:chewing_tobacco",
+    "count": 3
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

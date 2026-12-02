@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.a3",
+  "icon": "tobacco:pot_still",
+  "category": "tobacco:alcohol",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a3.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a3.p2"
+    }
+  ],
+  "advancement": "tobacco:heart_of_run"
+}

@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:fermented_tobacco_leaf"
+    },
+    "title": {
+      "translate": "advancements.tobacco.quality_s.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.quality_s.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:green_tobacco_leaf",
+              "tobacco:dried_tobacco_leaf",
+              "tobacco:fermented_tobacco_leaf",
+              "tobacco:chopped_tobacco"
+            ],
+            "components": {
+              "tobacco:quality": "s"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:fermented_patience"
+}

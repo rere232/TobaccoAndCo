@@ -1,0 +1,25 @@
+{
+  "type": "tobacco:processing",
+  "machine": "brew_kettle",
+  "inputs": [
+    {
+      "item": "tobacco:red_wine"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:mulled_wine",
+        "count": 1
+      }
+    }
+  ],
+  "time": 400,
+  "copy_components": true
+}

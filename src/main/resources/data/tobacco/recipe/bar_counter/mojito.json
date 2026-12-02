@@ -1,0 +1,29 @@
+{
+  "type": "tobacco:station",
+  "station": "bar_counter",
+  "inputs": [
+    {
+      "item": "tobacco:white_rum"
+    },
+    {
+      "item": "tobacco:mint"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "tobacco:sparkling_water"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:shaker"
+    }
+  ],
+  "result": {
+    "id": "tobacco:mojito",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

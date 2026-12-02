@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:pastis",
+  "family": "spirit",
+  "alcohol": 14,
+  "effects": [
+    {
+      "effect": "tobacco:clarity",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:warmth",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

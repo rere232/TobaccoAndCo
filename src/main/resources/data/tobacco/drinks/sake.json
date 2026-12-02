@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:sake",
+  "family": "fermented",
+  "alcohol": 10,
+  "effects": [
+    {
+      "effect": "tobacco:concentration",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:clarity",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

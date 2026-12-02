@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "tobacco:block/salt_pan"
+    },
+    "active=true,facing=north": {
+      "model": "tobacco:block/salt_pan_on"
+    },
+    "active=false,facing=east": {
+      "model": "tobacco:block/salt_pan",
+      "y": 90
+    },
+    "active=true,facing=east": {
+      "model": "tobacco:block/salt_pan_on",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "tobacco:block/salt_pan",
+      "y": 180
+    },
+    "active=true,facing=south": {
+      "model": "tobacco:block/salt_pan_on",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "tobacco:block/salt_pan",
+      "y": 270
+    },
+    "active=true,facing=west": {
+      "model": "tobacco:block/salt_pan_on",
+      "y": 270
+    }
+  }
+}

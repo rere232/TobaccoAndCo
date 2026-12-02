@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "tobacco:block/flavor_infuser_front_on",
+    "side": "tobacco:block/flavor_infuser_side",
+    "top": "tobacco:block/flavor_infuser_top"
+  }
+}

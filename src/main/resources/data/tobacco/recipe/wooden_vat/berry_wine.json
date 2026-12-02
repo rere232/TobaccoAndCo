@@ -1,0 +1,28 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "wooden_vat",
+    "steel_vat"
+  ],
+  "inputs": [
+    {
+      "item": "minecraft:sweet_berries",
+      "count": 6
+    },
+    {
+      "item": "tobacco:yeast"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:berry_wine",
+        "count": 1
+      }
+    }
+  ],
+  "time": 48000
+}

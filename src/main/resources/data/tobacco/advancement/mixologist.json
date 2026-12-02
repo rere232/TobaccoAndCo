@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:shaker"
+    },
+    "title": {
+      "translate": "advancements.tobacco.mixologist.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.mixologist.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "mixologist"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:heart_of_run",
+  "rewards": {
+    "experience": 100
+  }
+}

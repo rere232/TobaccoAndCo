@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:portion_snus",
+  "family": "snus",
+  "nicotine": 12,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 180,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:concentration",
+      "duration": 180,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "bad_breath",
+    "water_ok"
+  ]
+}

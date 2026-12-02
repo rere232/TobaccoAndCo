@@ -1,0 +1,19 @@
+{
+  "item": "tobacco:wooden_pipe",
+  "family": "pipe",
+  "nicotine": 10,
+  "harm": 2,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "tobacco:calm",
+      "duration": 240,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:concentration",
+      "duration": 240,
+      "amplifier": 0
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "tobacco:station",
+  "station": "electronics_bench",
+  "inputs": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 2
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:glass_pane"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:e_cigarette",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": false
+}

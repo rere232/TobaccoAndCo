@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tobacco:item/mash",
+    "layer1": "tobacco:item/mash_liquid"
+  }
+}

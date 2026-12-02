@@ -1,0 +1,17 @@
+{
+  "item": "tobacco:cigarillo",
+  "family": "cigar",
+  "nicotine": 12,
+  "harm": 3,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "cigar"
+  ]
+}

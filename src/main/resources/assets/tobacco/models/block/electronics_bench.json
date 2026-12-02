@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "tobacco:block/electronics_bench_front",
+    "side": "tobacco:block/electronics_bench_side",
+    "top": "tobacco:block/electronics_bench_top"
+  }
+}

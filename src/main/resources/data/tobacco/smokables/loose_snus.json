@@ -1,0 +1,16 @@
+{
+  "item": "tobacco:loose_snus",
+  "family": "snus",
+  "nicotine": 10,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "bad_breath",
+    "water_ok"
+  ]
+}

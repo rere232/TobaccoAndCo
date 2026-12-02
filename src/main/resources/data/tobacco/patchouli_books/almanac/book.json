@@ -1,0 +1,10 @@
+{
+  "name": "book.tobacco.almanac.name",
+  "landing_text": "book.tobacco.almanac.landing",
+  "i18n": true,
+  "use_resource_pack": true,
+  "model": "patchouli:book_brown",
+  "show_progress": true,
+  "creative_tab": "tobacco:main",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "tobacco:block/pipe_workshop_front",
+    "side": "tobacco:block/pipe_workshop_side",
+    "top": "tobacco:block/pipe_workshop_top"
+  }
+}

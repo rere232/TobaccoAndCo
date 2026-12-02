@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tobacco:block/no_smoking_sign"
+    },
+    "facing=east": {
+      "model": "tobacco:block/no_smoking_sign",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tobacco:block/no_smoking_sign",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tobacco:block/no_smoking_sign",
+      "y": 270
+    }
+  }
+}

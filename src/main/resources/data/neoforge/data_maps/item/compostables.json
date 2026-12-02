@@ -1,0 +1,40 @@
+{
+  "values": {
+    "tobacco:green_tobacco_leaf": {
+      "chance": 0.3
+    },
+    "tobacco:moldy_tobacco_leaf": {
+      "chance": 0.65
+    },
+    "tobacco:tobacco_stalk": {
+      "chance": 0.3
+    },
+    "tobacco:mint": {
+      "chance": 0.3
+    },
+    "tobacco:marc": {
+      "chance": 0.5
+    },
+    "tobacco:spent_grain": {
+      "chance": 0.5
+    },
+    "tobacco:hops": {
+      "chance": 0.3
+    },
+    "tobacco:red_grapes": {
+      "chance": 0.3
+    },
+    "tobacco:white_grapes": {
+      "chance": 0.3
+    },
+    "tobacco:barley": {
+      "chance": 0.65
+    },
+    "tobacco:cherries": {
+      "chance": 0.3
+    },
+    "tobacco:juniper_berries": {
+      "chance": 0.3
+    }
+  }
+}

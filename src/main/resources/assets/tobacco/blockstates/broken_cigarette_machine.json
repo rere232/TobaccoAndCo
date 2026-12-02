@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tobacco:block/broken_cigarette_machine"
+    },
+    "facing=east": {
+      "model": "tobacco:block/broken_cigarette_machine",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tobacco:block/broken_cigarette_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tobacco:block/broken_cigarette_machine",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "pot_still",
+    "distillation_column"
+  ],
+  "inputs": [
+    {
+      "item": "tobacco:marc",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:marc_brandy",
+        "count": 1
+      }
+    }
+  ],
+  "time": 1200
+}

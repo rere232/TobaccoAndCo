@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:ashtray"
+    },
+    "title": {
+      "translate": "advancements.tobacco.good_citizen.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.good_citizen.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "good_citizen"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:first_puff"
+}

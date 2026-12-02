@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.t4",
+  "icon": "tobacco:e_cigarette",
+  "category": "tobacco:tobacco",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t4.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t4.p2"
+    }
+  ],
+  "advancement": "tobacco:chemist"
+}

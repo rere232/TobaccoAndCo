@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:barley",
+    "tobacco:hops",
+    "tobacco:red_grapes",
+    "tobacco:white_grapes",
+    "tobacco:rice",
+    "tobacco:agave_heart",
+    "tobacco:wormwood",
+    "tobacco:anise"
+  ]
+}

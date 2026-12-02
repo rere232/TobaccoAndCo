@@ -1,0 +1,13 @@
+{
+  "item": "tobacco:mead",
+  "family": "fermented",
+  "alcohol": 8,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

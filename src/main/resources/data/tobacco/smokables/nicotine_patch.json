@@ -1,0 +1,7 @@
+{
+  "item": "tobacco:nicotine_patch",
+  "family": "quit_aid",
+  "nicotine": 2,
+  "relief": 1200,
+  "clean_aid": true
+}

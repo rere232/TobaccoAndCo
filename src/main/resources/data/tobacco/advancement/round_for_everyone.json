@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:beer_tap"
+    },
+    "title": {
+      "translate": "advancements.tobacco.round_for_everyone.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.round_for_everyone.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "round_for_everyone"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:home_brewer",
+  "rewards": {
+    "experience": 50
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "tobacco:station",
+  "station": "cigar_table",
+  "inputs": [
+    {
+      "item": "tobacco:fermented_tobacco_leaf",
+      "count": 2
+    },
+    {
+      "item": "tobacco:dried_tobacco_leaf"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:cigar_mold"
+    }
+  ],
+  "result": {
+    "id": "tobacco:cigarillo",
+    "count": 2
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

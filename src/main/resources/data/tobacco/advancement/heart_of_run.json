@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:pot_still"
+    },
+    "title": {
+      "translate": "advancements.tobacco.heart_of_run.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.heart_of_run.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "perfect_cut"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:winemaker",
+  "rewards": {
+    "recipes": [
+      "tobacco:bar_counter",
+      "tobacco:beer_tap",
+      "tobacco:bottler",
+      "tobacco:distillation_column",
+      "tobacco:hydraulic_press",
+      "tobacco:liquid_tank",
+      "tobacco:nether_aging_barrel",
+      "tobacco:shaker",
+      "tobacco:shot_glass",
+      "tobacco:steel_vat",
+      "tobacco:wine_cellar"
+    ]
+  }
+}

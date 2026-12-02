@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:stout",
+  "family": "beer",
+  "alcohol": 8,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:resistance",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

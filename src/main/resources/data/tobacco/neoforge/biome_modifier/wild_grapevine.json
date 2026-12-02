@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": "tobacco:wild_grapevine",
+  "step": "vegetal_decoration"
+}

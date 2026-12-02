@@ -1,0 +1,26 @@
+{
+  "type": "tobacco:station",
+  "station": "bar_counter",
+  "inputs": [
+    {
+      "item": "tobacco:vodka"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:shaker"
+    }
+  ],
+  "result": {
+    "id": "tobacco:chorus_liqueur",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

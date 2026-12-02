@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:dried_tobacco_leaf"
+    },
+    "title": {
+      "translate": "advancements.tobacco.it_dries.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.it_dries.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:dried_tobacco_leaf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:green_thumb"
+}

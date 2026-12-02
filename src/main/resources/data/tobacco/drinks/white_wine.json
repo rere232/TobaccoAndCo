@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:white_wine",
+  "family": "wine",
+  "alcohol": 10,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 180,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:water_breathing",
+      "duration": 180,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "wine"
+  ],
+  "nicotine": 0
+}

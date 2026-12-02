@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:processing",
+  "machine": "flavor_infuser",
+  "inputs": [
+    {
+      "item": "minecraft:sugar_cane",
+      "count": 2
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:molasses",
+        "count": 2
+      }
+    }
+  ],
+  "time": 200
+}

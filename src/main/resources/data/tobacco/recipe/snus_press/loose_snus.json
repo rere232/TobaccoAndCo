@@ -1,0 +1,24 @@
+{
+  "type": "tobacco:processing",
+  "machine": "snus_press",
+  "inputs": [
+    {
+      "item": "tobacco:tobacco_powder",
+      "count": 2
+    },
+    {
+      "item": "tobacco:salt"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:loose_snus",
+        "count": 4
+      }
+    }
+  ],
+  "time": 200,
+  "water": 250,
+  "copy_components": true
+}

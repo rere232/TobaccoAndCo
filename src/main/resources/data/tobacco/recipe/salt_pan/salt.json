@@ -1,0 +1,15 @@
+{
+  "type": "tobacco:processing",
+  "machine": "salt_pan",
+  "inputs": [],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:salt",
+        "count": 2
+      }
+    }
+  ],
+  "time": 2400,
+  "water": 1000
+}

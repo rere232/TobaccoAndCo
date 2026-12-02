@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:grand_cru"
+    },
+    "title": {
+      "translate": "advancements.tobacco.grand_cru.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.grand_cru.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:grand_cru"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:sommelier",
+  "rewards": {
+    "experience": 150
+  }
+}

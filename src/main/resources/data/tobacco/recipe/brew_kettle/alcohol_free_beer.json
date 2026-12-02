@@ -1,0 +1,19 @@
+{
+  "type": "tobacco:processing",
+  "machine": "brew_kettle",
+  "inputs": [
+    {
+      "item": "tobacco:blonde_beer"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:alcohol_free_beer",
+        "count": 1
+      }
+    }
+  ],
+  "time": 600,
+  "copy_components": true
+}

@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:processing",
+  "machine": "flavor_infuser",
+  "inputs": [
+    {
+      "item": "tobacco:chopped_tobacco",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:berry_pipe_tobacco",
+        "count": 2
+      }
+    }
+  ],
+  "time": 200,
+  "copy_components": true
+}

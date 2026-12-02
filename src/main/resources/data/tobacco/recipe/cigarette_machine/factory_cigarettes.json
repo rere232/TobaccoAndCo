@@ -1,0 +1,28 @@
+{
+  "type": "tobacco:processing",
+  "machine": "cigarette_machine",
+  "inputs": [
+    {
+      "item": "tobacco:chopped_tobacco",
+      "count": 4
+    },
+    {
+      "item": "tobacco:rolling_paper",
+      "count": 4
+    },
+    {
+      "item": "tobacco:filter",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:factory_cigarette",
+        "count": 20
+      }
+    }
+  ],
+  "time": 200,
+  "copy_components": true
+}

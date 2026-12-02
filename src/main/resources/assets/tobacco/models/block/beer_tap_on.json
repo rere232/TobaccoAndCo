@@ -1,0 +1,6 @@
+{
+  "parent": "tobacco:block/beer_tap",
+  "textures": {
+    "0": "tobacco:block/beer_tap_front_on"
+  }
+}

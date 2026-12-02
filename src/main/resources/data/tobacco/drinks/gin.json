@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:gin",
+  "family": "spirit",
+  "alcohol": 17,
+  "effects": [
+    {
+      "effect": "tobacco:clarity",
+      "duration": 90,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:night_vision",
+      "duration": 90,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

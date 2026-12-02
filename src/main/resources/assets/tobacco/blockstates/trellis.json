@@ -1,0 +1,117 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "tobacco:block/trellis"
+      }
+    },
+    {
+      "when": {
+        "plant": "hops",
+        "age": "0"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_hops_0"
+      }
+    },
+    {
+      "when": {
+        "plant": "hops",
+        "age": "1"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_hops_1"
+      }
+    },
+    {
+      "when": {
+        "plant": "hops",
+        "age": "2"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_hops_2"
+      }
+    },
+    {
+      "when": {
+        "plant": "hops",
+        "age": "3"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_hops_3"
+      }
+    },
+    {
+      "when": {
+        "plant": "red_grape",
+        "age": "0"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_red_grape_0"
+      }
+    },
+    {
+      "when": {
+        "plant": "red_grape",
+        "age": "1"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_red_grape_1"
+      }
+    },
+    {
+      "when": {
+        "plant": "red_grape",
+        "age": "2"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_red_grape_2"
+      }
+    },
+    {
+      "when": {
+        "plant": "red_grape",
+        "age": "3"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_red_grape_3"
+      }
+    },
+    {
+      "when": {
+        "plant": "white_grape",
+        "age": "0"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_white_grape_0"
+      }
+    },
+    {
+      "when": {
+        "plant": "white_grape",
+        "age": "1"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_white_grape_1"
+      }
+    },
+    {
+      "when": {
+        "plant": "white_grape",
+        "age": "2"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_white_grape_2"
+      }
+    },
+    {
+      "when": {
+        "plant": "white_grape",
+        "age": "3"
+      },
+      "apply": {
+        "model": "tobacco:block/trellis_white_grape_3"
+      }
+    }
+  ]
+}

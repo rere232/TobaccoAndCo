@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:green_tobacco_leaf"
+    },
+    "title": {
+      "translate": "advancements.tobacco.green_thumb.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.green_thumb.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:green_tobacco_leaf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:root",
+  "rewards": {
+    "recipes": [
+      "tobacco:ashtray",
+      "tobacco:drying_rack",
+      "tobacco:filter_from_charcoal",
+      "tobacco:filter_from_wool",
+      "tobacco:lighter",
+      "tobacco:magnifier",
+      "tobacco:matches",
+      "tobacco:menthol_snuff",
+      "tobacco:mint_tea",
+      "tobacco:mortar",
+      "tobacco:rolling_paper",
+      "tobacco:rolling_table",
+      "tobacco:salt_pan"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:processing",
+  "machine": "packager",
+  "inputs": [
+    {
+      "item": "tobacco:factory_cigarette",
+      "count": 20
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:cigarette_pack",
+        "count": 1
+      }
+    }
+  ],
+  "time": 100,
+  "copy_components": true
+}

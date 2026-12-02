@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:processing",
+  "machine": "germinator",
+  "inputs": [
+    {
+      "item": "tobacco:yeast"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:yeast",
+        "count": 3
+      }
+    }
+  ],
+  "time": 24000,
+  "water": 250
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:cigarette_case",
+    "tobacco:cigar_case",
+    "tobacco:snuff_box",
+    "tobacco:snus_box",
+    "tobacco:canteen"
+  ]
+}

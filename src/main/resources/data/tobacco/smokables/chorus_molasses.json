@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:chorus_molasses",
+  "family": "hookah",
+  "nicotine": 6,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:slow_falling",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ]
+}

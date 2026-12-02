@@ -1,0 +1,11 @@
+{
+  "parent": "tobacco:block/rolling_table",
+  "textures": {
+    "0": "tobacco:block/cigar_table_top",
+    "1": "tobacco:block/cigar_table_side",
+    "2": "tobacco:block/cigar_table_side",
+    "3": "tobacco:item/fermented_tobacco_leaf",
+    "4": "tobacco:item/rolling_paper",
+    "particle": "tobacco:block/cigar_table_side"
+  }
+}

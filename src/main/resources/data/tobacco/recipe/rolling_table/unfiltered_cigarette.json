@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:station",
+  "station": "rolling_table",
+  "inputs": [
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:chopped_tobacco",
+      "components": {
+        "tobacco:variety": "burley"
+      }
+    },
+    {
+      "item": "tobacco:rolling_paper"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:unfiltered_cigarette",
+    "count": 3
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

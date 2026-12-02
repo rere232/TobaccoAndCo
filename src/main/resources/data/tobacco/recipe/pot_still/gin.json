@@ -1,0 +1,30 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "pot_still",
+    "distillation_column"
+  ],
+  "inputs": [
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:wash",
+      "components": {
+        "tobacco:target": "tobacco:vodka"
+      }
+    },
+    {
+      "item": "tobacco:juniper_berries",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:gin",
+        "count": 1
+      }
+    }
+  ],
+  "time": 1200,
+  "copy_components": true
+}

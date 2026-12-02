@@ -1,0 +1,13 @@
+{
+  "item": "tobacco:honey_pipe_tobacco",
+  "family": "pipe",
+  "nicotine": 0,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 10,
+      "amplifier": 0
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage0"
+    },
+    "age=0,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage0"
+    },
+    "age=1,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage1"
+    },
+    "age=1,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage1"
+    },
+    "age=2,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage2"
+    },
+    "age=2,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage2"
+    },
+    "age=3,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage3"
+    },
+    "age=3,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage3"
+    },
+    "age=4,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage4"
+    },
+    "age=4,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage4"
+    },
+    "age=5,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage5"
+    },
+    "age=5,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage5_topped"
+    },
+    "age=6,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage6"
+    },
+    "age=6,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage6_topped"
+    },
+    "age=7,topped=false": {
+      "model": "tobacco:block/rustica_tobacco_stage7"
+    },
+    "age=7,topped=true": {
+      "model": "tobacco:block/rustica_tobacco_stage7_topped"
+    }
+  }
+}

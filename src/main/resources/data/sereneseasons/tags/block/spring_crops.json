@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tobacco:virginia_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:burley_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:oriental_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:criollo_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:rustica_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:barley",
+      "required": false
+    },
+    {
+      "id": "tobacco:anise",
+      "required": false
+    },
+    {
+      "id": "tobacco:mint",
+      "required": false
+    }
+  ]
+}

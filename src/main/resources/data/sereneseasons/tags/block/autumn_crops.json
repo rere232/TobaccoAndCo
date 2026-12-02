@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tobacco:barley",
+      "required": false
+    },
+    {
+      "id": "tobacco:trellis",
+      "required": false
+    },
+    {
+      "id": "tobacco:juniper_bush",
+      "required": false
+    },
+    {
+      "id": "tobacco:rustica_tobacco",
+      "required": false
+    }
+  ]
+}

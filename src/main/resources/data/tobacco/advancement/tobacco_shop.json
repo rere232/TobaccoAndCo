@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:tobacconist_counter"
+    },
+    "title": {
+      "translate": "advancements.tobacco.tobacco_shop.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.tobacco_shop.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "tobacco_shop"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:fermented_patience"
+}

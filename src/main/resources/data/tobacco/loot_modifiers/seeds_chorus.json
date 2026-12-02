@@ -1,0 +1,21 @@
+{
+  "type": "tobacco:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "minecraft:chorus_flower"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.08
+    }
+  ],
+  "item": "tobacco:chorus_seeds",
+  "min": 1,
+  "max": 1
+}

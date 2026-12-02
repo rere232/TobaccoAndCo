@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:kirsch",
+  "family": "brandy",
+  "alcohol": 17,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 60,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:luck",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

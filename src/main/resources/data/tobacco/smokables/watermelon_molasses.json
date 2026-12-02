@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:watermelon_molasses",
+  "family": "hookah",
+  "nicotine": 6,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:saturation",
+      "duration": 2,
+      "amplifier": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:nicopod_4mg",
+  "family": "pouch",
+  "nicotine": 6,
+  "effects": [
+    {
+      "effect": "tobacco:concentration",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "relief": 300,
+  "clean_aid": true,
+  "flags": [
+    "bad_breath",
+    "water_ok"
+  ]
+}

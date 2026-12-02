@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:virginia_seeds"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:burley_seeds"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:oriental_seeds"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:criollo_seeds"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tobacco:rustica_seeds"
+        }
+      ]
+    }
+  ]
+}

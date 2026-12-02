@@ -1,0 +1,13 @@
+{
+  "item": "tobacco:ipa",
+  "family": "beer",
+  "alcohol": 9,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 90,
+      "amplifier": 1
+    }
+  ],
+  "nicotine": 0
+}

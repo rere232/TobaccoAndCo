@@ -1,0 +1,32 @@
+{
+  "item": "tobacco:vintage_cigar",
+  "family": "cigar",
+  "nicotine": 18,
+  "harm": 2,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:resistance",
+      "duration": 600,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:concentration",
+      "duration": 600,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:luck",
+      "duration": 600,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 600,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "cigar"
+  ]
+}

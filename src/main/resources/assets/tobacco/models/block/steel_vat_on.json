@@ -1,0 +1,6 @@
+{
+  "parent": "tobacco:block/steel_vat",
+  "textures": {
+    "0": "tobacco:block/steel_vat_front_on"
+  }
+}

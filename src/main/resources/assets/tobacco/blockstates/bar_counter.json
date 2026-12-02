@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tobacco:block/bar_counter"
+    },
+    "facing=east": {
+      "model": "tobacco:block/bar_counter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tobacco:block/bar_counter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tobacco:block/bar_counter",
+      "y": 270
+    }
+  }
+}

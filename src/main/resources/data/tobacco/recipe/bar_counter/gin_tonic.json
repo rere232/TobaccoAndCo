@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:station",
+  "station": "bar_counter",
+  "inputs": [
+    {
+      "item": "tobacco:gin"
+    },
+    {
+      "item": "tobacco:sparkling_water"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:shaker"
+    }
+  ],
+  "result": {
+    "id": "tobacco:gin_tonic",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

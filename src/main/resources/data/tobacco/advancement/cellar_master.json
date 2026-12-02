@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:wine_cellar"
+    },
+    "title": {
+      "translate": "advancements.tobacco.cellar_master.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.cellar_master.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "cellar_master"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:grand_cru",
+  "rewards": {
+    "experience": 200
+  }
+}

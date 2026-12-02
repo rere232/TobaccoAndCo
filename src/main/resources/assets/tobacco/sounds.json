@@ -1,0 +1,149 @@
+{
+  "match_strike": {
+    "subtitle": "subtitles.tobacco.match_strike",
+    "sounds": [
+      {
+        "name": "minecraft:fire/ignite",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "lighter_flick": {
+    "subtitle": "subtitles.tobacco.lighter_flick",
+    "sounds": [
+      {
+        "name": "minecraft:random/click",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "inhale": {
+    "subtitle": "subtitles.tobacco.inhale",
+    "sounds": [
+      {
+        "name": "minecraft:random/breath",
+        "pitch": 1.5
+      }
+    ]
+  },
+  "exhale": {
+    "subtitle": "subtitles.tobacco.exhale",
+    "sounds": [
+      {
+        "name": "minecraft:random/fizz",
+        "pitch": 1.8
+      }
+    ]
+  },
+  "cough_light": {
+    "subtitle": "subtitles.tobacco.cough_light",
+    "sounds": [
+      {
+        "name": "minecraft:mob/panda/sneeze1",
+        "pitch": 0.7
+      }
+    ]
+  },
+  "cough_medium": {
+    "subtitle": "subtitles.tobacco.cough_medium",
+    "sounds": [
+      {
+        "name": "minecraft:mob/panda/sneeze2",
+        "pitch": 0.6
+      }
+    ]
+  },
+  "cough_heavy": {
+    "subtitle": "subtitles.tobacco.cough_heavy",
+    "sounds": [
+      {
+        "name": "minecraft:mob/panda/sneeze3",
+        "pitch": 0.5
+      }
+    ]
+  },
+  "sneeze": {
+    "subtitle": "subtitles.tobacco.sneeze",
+    "sounds": [
+      {
+        "name": "minecraft:mob/panda/sneeze1",
+        "pitch": 1.1
+      },
+      {
+        "name": "minecraft:mob/panda/sneeze2",
+        "pitch": 1.1
+      }
+    ]
+  },
+  "spit": {
+    "subtitle": "subtitles.tobacco.spit",
+    "sounds": [
+      {
+        "name": "minecraft:mob/llama/spit1",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:mob/llama/spit2",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "hookah_bubble": {
+    "subtitle": "subtitles.tobacco.hookah_bubble",
+    "sounds": [
+      {
+        "name": "minecraft:block/bubble_column/upwards_ambient1",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:block/bubble_column/upwards_ambient2",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ember_sizzle": {
+    "subtitle": "subtitles.tobacco.ember_sizzle",
+    "sounds": [
+      {
+        "name": "minecraft:fire/fire",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "cigarette_machine": {
+    "subtitle": "subtitles.tobacco.cigarette_machine",
+    "sounds": [
+      {
+        "name": "minecraft:block/grindstone/grindstone1",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "fermentation_bubbles": {
+    "subtitle": "subtitles.tobacco.fermentation_bubbles",
+    "sounds": [
+      {
+        "name": "minecraft:block/bubble_column/bubble1",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "hiccup": {
+    "subtitle": "subtitles.tobacco.hiccup",
+    "sounds": [
+      {
+        "name": "minecraft:mob/fox/sniff1",
+        "pitch": 1.4
+      }
+    ]
+  },
+  "cork_pop": {
+    "subtitle": "subtitles.tobacco.cork_pop",
+    "sounds": [
+      {
+        "name": "minecraft:random/pop",
+        "pitch": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "tobacco:station",
+  "station": "bar_counter",
+  "inputs": [
+    {
+      "item": "tobacco:vodka"
+    },
+    {
+      "item": "tobacco:mint"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:shaker"
+    }
+  ],
+  "result": {
+    "id": "tobacco:mint_liqueur",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

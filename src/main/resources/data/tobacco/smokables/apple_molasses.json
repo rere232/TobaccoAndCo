@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:apple_molasses",
+  "family": "hookah",
+  "nicotine": 6,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 10,
+      "amplifier": 0
+    }
+  ]
+}

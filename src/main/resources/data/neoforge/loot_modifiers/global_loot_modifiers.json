@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "entries": [
+    "tobacco:seeds_virginia",
+    "tobacco:seeds_burley",
+    "tobacco:seeds_criollo",
+    "tobacco:seeds_rustica",
+    "tobacco:seeds_oriental",
+    "tobacco:seeds_chorus",
+    "tobacco:seeds_crimson",
+    "tobacco:seeds_barley",
+    "tobacco:rice_from_swamp_grass",
+    "tobacco:cherries",
+    "tobacco:grapes_from_oak_leaves",
+    "tobacco:village_dried_leaves",
+    "tobacco:village_seeds",
+    "tobacco:village_bottles",
+    "tobacco:mineshaft_matches",
+    "tobacco:mineshaft_chew",
+    "tobacco:shipwreck_cigar_case",
+    "tobacco:bastion_crimson_seeds",
+    "tobacco:bastion_fire_water",
+    "tobacco:pillager_outpost_keg",
+    "tobacco:pillager_captain_cigar",
+    "tobacco:piglin_cigar"
+  ]
+}

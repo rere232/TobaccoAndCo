@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:cigarillo",
+    "tobacco:classic_cigar",
+    "tobacco:unaged_cigar",
+    "tobacco:luxury_cigar",
+    "tobacco:vintage_cigar",
+    "tobacco:chorus_cigar",
+    "tobacco:gold_banded_cigar"
+  ]
+}

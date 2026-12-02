@@ -1,0 +1,26 @@
+{
+  "item": "tobacco:grand_cru",
+  "family": "wine",
+  "alcohol": 12,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 360,
+      "amplifier": 1
+    },
+    {
+      "effect": "tobacco:conviviality",
+      "duration": 360,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:luck",
+      "duration": 360,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "wine"
+  ],
+  "nicotine": 0
+}

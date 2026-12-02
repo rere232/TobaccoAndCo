@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.t2",
+  "icon": "tobacco:classic_cigar",
+  "category": "tobacco:tobacco",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t2.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t2.p2"
+    }
+  ],
+  "advancement": "tobacco:fermented_patience"
+}

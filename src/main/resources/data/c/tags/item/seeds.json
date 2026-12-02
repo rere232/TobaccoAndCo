@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:virginia_seeds",
+    "tobacco:burley_seeds",
+    "tobacco:oriental_seeds",
+    "tobacco:criollo_seeds",
+    "tobacco:rustica_seeds",
+    "tobacco:crimson_seeds",
+    "tobacco:chorus_seeds",
+    "tobacco:barley_seeds",
+    "tobacco:wormwood_seeds",
+    "tobacco:anise_seeds"
+  ]
+}

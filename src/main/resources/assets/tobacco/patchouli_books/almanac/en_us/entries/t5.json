@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.t5",
+  "icon": "tobacco:vintage_cigar",
+  "category": "tobacco:tobacco",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t5.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.t5.p2"
+    }
+  ],
+  "advancement": "tobacco:vintage"
+}

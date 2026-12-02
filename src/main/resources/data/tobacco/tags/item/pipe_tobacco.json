@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:chopped_tobacco",
+    "tobacco:honey_pipe_tobacco",
+    "tobacco:berry_pipe_tobacco",
+    "tobacco:cocoa_pipe_tobacco",
+    "tobacco:apple_pipe_tobacco"
+  ]
+}

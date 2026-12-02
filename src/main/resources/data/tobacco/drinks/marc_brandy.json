@@ -1,0 +1,16 @@
+{
+  "item": "tobacco:marc_brandy",
+  "family": "brandy",
+  "alcohol": 17,
+  "effects": [
+    {
+      "effect": "tobacco:courage",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

@@ -1,0 +1,20 @@
+{
+  "type": "tobacco:processing",
+  "machine": "germinator",
+  "inputs": [
+    {
+      "item": "tobacco:barley",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:sprouted_barley",
+        "count": 4
+      }
+    }
+  ],
+  "time": 24000,
+  "water": 500
+}

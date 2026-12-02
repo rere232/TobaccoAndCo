@@ -1,0 +1,24 @@
+{
+  "type": "tobacco:processing",
+  "machine": "flavor_infuser",
+  "inputs": [
+    {
+      "item": "tobacco:nicotine_vial"
+    },
+    {
+      "item": "tobacco:glycerin"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:e_liquid",
+        "count": 2
+      }
+    }
+  ],
+  "time": 200
+}

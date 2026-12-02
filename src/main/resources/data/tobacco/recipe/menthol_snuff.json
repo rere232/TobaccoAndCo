@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tobacco:snuff"
+    },
+    {
+      "item": "tobacco:mint"
+    }
+  ],
+  "result": {
+    "id": "tobacco:menthol_snuff",
+    "count": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tobacco:virginia_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:burley_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:oriental_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:criollo_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:rustica_tobacco",
+      "required": false
+    },
+    {
+      "id": "tobacco:rice",
+      "required": false
+    },
+    {
+      "id": "tobacco:agave",
+      "required": false
+    },
+    {
+      "id": "tobacco:trellis",
+      "required": false
+    },
+    {
+      "id": "tobacco:wormwood",
+      "required": false
+    },
+    {
+      "id": "tobacco:mint",
+      "required": false
+    }
+  ]
+}

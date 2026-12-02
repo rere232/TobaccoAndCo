@@ -1,0 +1,31 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "screw_press",
+    "hydraulic_press"
+  ],
+  "inputs": [
+    {
+      "item": "tobacco:white_grapes",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:white_grape_juice",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "tobacco:marc",
+        "count": 1
+      }
+    }
+  ],
+  "time": 160
+}

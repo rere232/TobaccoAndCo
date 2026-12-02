@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.a1",
+  "icon": "tobacco:wooden_vat",
+  "category": "tobacco:alcohol",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a1.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a1.p2"
+    }
+  ],
+  "advancement": "tobacco:yeast_mother"
+}

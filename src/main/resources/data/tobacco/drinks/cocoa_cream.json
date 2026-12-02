@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:cocoa_cream",
+  "family": "liqueur",
+  "alcohol": 10,
+  "effects": [
+    {
+      "effect": "minecraft:saturation",
+      "duration": 2,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:courage",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

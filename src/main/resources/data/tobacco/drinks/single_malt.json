@@ -1,0 +1,27 @@
+{
+  "item": "tobacco:single_malt",
+  "family": "spirit",
+  "alcohol": 18,
+  "effects": [
+    {
+      "effect": "tobacco:courage",
+      "duration": 240,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:resistance",
+      "duration": 240,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:concentration",
+      "duration": 240,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit",
+    "whisky_or_rum"
+  ],
+  "nicotine": 0
+}

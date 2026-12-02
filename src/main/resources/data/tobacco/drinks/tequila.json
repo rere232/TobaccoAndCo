@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:tequila",
+  "family": "spirit",
+  "alcohol": 18,
+  "effects": [
+    {
+      "effect": "tobacco:courage",
+      "duration": 60,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:haste",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit"
+  ],
+  "nicotine": 0
+}

@@ -1,0 +1,28 @@
+{
+  "type": "tobacco:station",
+  "station": "cigar_table",
+  "inputs": [
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:fermented_tobacco_leaf",
+      "components": {
+        "tobacco:variety": "criollo"
+      },
+      "count": 3
+    },
+    {
+      "item": "tobacco:dried_tobacco_leaf"
+    }
+  ],
+  "tools": [
+    {
+      "item": "tobacco:cigar_mold"
+    }
+  ],
+  "result": {
+    "id": "tobacco:classic_cigar",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:red_wine",
+    "tobacco:white_wine",
+    "tobacco:rose_wine",
+    "tobacco:sparkling_wine",
+    "tobacco:mulled_wine",
+    "tobacco:grand_cru",
+    "tobacco:berry_wine"
+  ]
+}

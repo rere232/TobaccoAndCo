@@ -1,0 +1,22 @@
+{
+  "item": "tobacco:classic_cigar",
+  "family": "cigar",
+  "nicotine": 15,
+  "harm": 3,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:resistance",
+      "duration": 300,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:concentration",
+      "duration": 300,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "cigar"
+  ]
+}

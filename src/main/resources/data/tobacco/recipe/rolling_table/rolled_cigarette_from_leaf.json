@@ -1,0 +1,19 @@
+{
+  "type": "tobacco:station",
+  "station": "rolling_table",
+  "inputs": [
+    {
+      "item": "tobacco:dried_tobacco_leaf"
+    },
+    {
+      "item": "tobacco:rolling_paper"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:rolled_cigarette",
+    "count": 2
+  },
+  "accepts_filter": true,
+  "copy_components": true
+}

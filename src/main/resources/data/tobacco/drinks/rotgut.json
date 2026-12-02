@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:rotgut",
+  "family": "failed",
+  "alcohol": 20,
+  "effects": [
+    {
+      "effect": "minecraft:poison",
+      "duration": 30,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:blindness",
+      "duration": 30,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "rotgut"
+  ],
+  "nicotine": 0
+}

@@ -1,0 +1,26 @@
+{
+  "type": "tobacco:processing",
+  "machine": "brew_kettle",
+  "inputs": [
+    {
+      "item": "tobacco:malt",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:mash",
+        "count": 1,
+        "components": {
+          "tobacco:target": "tobacco:whisky"
+        }
+      }
+    }
+  ],
+  "time": 600,
+  "water": 1000
+}

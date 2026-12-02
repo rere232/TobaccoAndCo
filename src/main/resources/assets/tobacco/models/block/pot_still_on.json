@@ -1,0 +1,6 @@
+{
+  "parent": "tobacco:block/pot_still",
+  "textures": {
+    "0": "tobacco:block/pot_still_front_on"
+  }
+}

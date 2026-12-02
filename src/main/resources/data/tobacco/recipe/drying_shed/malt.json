@@ -1,0 +1,19 @@
+{
+  "type": "tobacco:processing",
+  "machine": "drying_shed",
+  "inputs": [
+    {
+      "item": "tobacco:sprouted_barley",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:malt",
+        "count": 8
+      }
+    }
+  ],
+  "time": 3000
+}

@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:wheat_beer",
+  "family": "beer",
+  "alcohol": 6,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:saturation",
+      "duration": 2,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

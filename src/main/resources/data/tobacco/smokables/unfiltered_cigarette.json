@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:unfiltered_cigarette",
+  "family": "cigarette",
+  "nicotine": 14,
+  "harm": 4,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 60,
+      "amplifier": 1
+    }
+  ]
+}

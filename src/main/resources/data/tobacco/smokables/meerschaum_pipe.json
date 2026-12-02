@@ -1,0 +1,19 @@
+{
+  "item": "tobacco:meerschaum_pipe",
+  "family": "pipe",
+  "nicotine": 10,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "tobacco:calm",
+      "duration": 300,
+      "amplifier": 1
+    },
+    {
+      "effect": "tobacco:concentration",
+      "duration": 300,
+      "amplifier": 0
+    }
+  ]
+}

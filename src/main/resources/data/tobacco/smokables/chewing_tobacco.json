@@ -1,0 +1,16 @@
+{
+  "item": "tobacco:chewing_tobacco",
+  "family": "chew",
+  "nicotine": 10,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 90,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spit",
+    "bad_breath"
+  ]
+}

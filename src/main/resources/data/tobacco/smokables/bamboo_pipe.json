@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:bamboo_pipe",
+  "family": "pipe",
+  "nicotine": 10,
+  "harm": 2,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "tobacco:calm",
+      "duration": 180,
+      "amplifier": 0
+    }
+  ]
+}

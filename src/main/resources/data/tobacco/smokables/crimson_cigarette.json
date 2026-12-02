@@ -1,0 +1,22 @@
+{
+  "item": "tobacco:crimson_cigarette",
+  "family": "cigarette",
+  "nicotine": 16,
+  "harm": 5,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:fire_resistance",
+      "duration": 60,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:haste",
+      "duration": 60,
+      "amplifier": 1
+    }
+  ],
+  "flags": [
+    "ignite"
+  ]
+}

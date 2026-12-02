@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:alcohol_free_beer",
+  "family": "soft",
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 30,
+      "amplifier": 0
+    }
+  ],
+  "relief": 120,
+  "clean_aid": true,
+  "nicotine": 0
+}

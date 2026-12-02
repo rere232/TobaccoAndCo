@@ -1,0 +1,27 @@
+{
+  "item": "tobacco:absinthe",
+  "family": "spirit",
+  "alcohol": 22,
+  "effects": [
+    {
+      "effect": "tobacco:concentration",
+      "duration": 120,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:night_vision",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:hallucination",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "spirit",
+    "hallucinate"
+  ],
+  "nicotine": 0
+}

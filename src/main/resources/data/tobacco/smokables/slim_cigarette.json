@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:slim_cigarette",
+  "family": "cigarette",
+  "nicotine": 6,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 45,
+      "amplifier": 0
+    }
+  ]
+}

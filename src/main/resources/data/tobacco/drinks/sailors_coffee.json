@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:sailors_coffee",
+  "family": "cocktail",
+  "alcohol": 14,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:courage",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "cocktail"
+  ],
+  "nicotine": 0
+}

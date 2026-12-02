@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:processing",
+  "machine": "filler",
+  "inputs": [
+    {
+      "item": "tobacco:nicotine_vial"
+    },
+    {
+      "item": "tobacco:cellulose",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:nicopod_4mg",
+        "count": 8
+      }
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:station",
+  "station": "pipe_workshop",
+  "inputs": [
+    {
+      "item": "minecraft:quartz",
+      "count": 3
+    },
+    {
+      "item": "minecraft:bone"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:meerschaum_pipe",
+    "count": 1
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

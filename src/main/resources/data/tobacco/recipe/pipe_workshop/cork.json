@@ -1,0 +1,20 @@
+{
+  "type": "tobacco:station",
+  "station": "pipe_workshop",
+  "inputs": [
+    {
+      "tag": "minecraft:planks"
+    }
+  ],
+  "tools": [
+    {
+      "item": "minecraft:shears"
+    }
+  ],
+  "result": {
+    "id": "tobacco:cork",
+    "count": 4
+  },
+  "accepts_filter": false,
+  "copy_components": true
+}

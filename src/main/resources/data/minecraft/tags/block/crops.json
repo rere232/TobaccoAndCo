@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:virginia_tobacco",
+    "tobacco:burley_tobacco",
+    "tobacco:oriental_tobacco",
+    "tobacco:criollo_tobacco",
+    "tobacco:rustica_tobacco",
+    "tobacco:crimson_tobacco",
+    "tobacco:chorus_tobacco",
+    "tobacco:barley",
+    "tobacco:wormwood",
+    "tobacco:anise",
+    "tobacco:agave"
+  ]
+}

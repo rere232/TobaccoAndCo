@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "tobacco:block/vending_machine_front",
+    "side": "tobacco:block/vending_machine_side",
+    "top": "tobacco:block/vending_machine_top"
+  }
+}

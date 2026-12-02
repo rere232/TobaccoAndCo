@@ -1,0 +1,30 @@
+{
+  "type": "tobacco:processing",
+  "machine": [
+    "pot_still",
+    "distillation_column"
+  ],
+  "inputs": [
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:wash",
+      "components": {
+        "tobacco:target": "tobacco:vodka"
+      }
+    },
+    {
+      "item": "tobacco:wormwood",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:absinthe",
+        "count": 1
+      }
+    }
+  ],
+  "time": 1200,
+  "copy_components": true
+}

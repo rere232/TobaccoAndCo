@@ -1,0 +1,22 @@
+{
+  "type": "tobacco:processing",
+  "machine": "brew_kettle",
+  "inputs": [
+    {
+      "item": "tobacco:mint"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:mint_tea",
+        "count": 1
+      }
+    }
+  ],
+  "time": 200,
+  "water": 250
+}

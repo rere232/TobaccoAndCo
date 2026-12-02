@@ -1,0 +1,24 @@
+{
+  "type": "tobacco:processing",
+  "machine": "flavor_infuser",
+  "inputs": [
+    {
+      "item": "tobacco:molasses"
+    },
+    {
+      "item": "tobacco:chopped_tobacco"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:glow_berry_molasses",
+        "count": 2
+      }
+    }
+  ],
+  "time": 200
+}

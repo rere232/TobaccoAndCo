@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:electronics_bench",
+    "tobacco:ashtray",
+    "tobacco:hookah",
+    "tobacco:no_smoking_sign",
+    "tobacco:liquid_tank",
+    "tobacco:copper_cable",
+    "tobacco:mortar",
+    "tobacco:chopper",
+    "tobacco:combustion_generator",
+    "tobacco:battery",
+    "tobacco:snus_press",
+    "tobacco:flavor_infuser",
+    "tobacco:cigarette_machine",
+    "tobacco:packager",
+    "tobacco:extraction_still",
+    "tobacco:filler",
+    "tobacco:vape_charger",
+    "tobacco:vending_machine",
+    "tobacco:salt_pan",
+    "tobacco:brew_kettle",
+    "tobacco:pot_still",
+    "tobacco:hydraulic_press",
+    "tobacco:steel_vat",
+    "tobacco:distillation_column",
+    "tobacco:bottler",
+    "tobacco:beer_tap",
+    "tobacco:broken_cigarette_machine"
+  ]
+}

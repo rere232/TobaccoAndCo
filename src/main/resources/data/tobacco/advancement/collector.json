@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:golden_cigarette_holder"
+    },
+    "title": {
+      "translate": "advancements.tobacco.collector.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.collector.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "collector"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:chemist",
+  "rewards": {
+    "loot": [
+      "tobacco:rewards/collector"
+    ]
+  }
+}

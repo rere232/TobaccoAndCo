@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:fermented_tobacco_leaf"
+    },
+    "title": {
+      "translate": "advancements.tobacco.fermented_patience.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.fermented_patience.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:fermented_tobacco_leaf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:it_dries",
+  "rewards": {
+    "recipes": [
+      "tobacco:chopper",
+      "tobacco:cigar_case",
+      "tobacco:cigar_cutter",
+      "tobacco:cigar_mold",
+      "tobacco:cigar_table",
+      "tobacco:cigarette_case",
+      "tobacco:cigarette_holder",
+      "tobacco:drying_shed",
+      "tobacco:fermentation_barrel",
+      "tobacco:no_smoking_sign",
+      "tobacco:pipe_workshop",
+      "tobacco:smoker",
+      "tobacco:snuff_box",
+      "tobacco:snus_box",
+      "tobacco:tobacconist_counter"
+    ]
+  }
+}

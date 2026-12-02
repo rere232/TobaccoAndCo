@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:nicotine_vial"
+    },
+    "title": {
+      "translate": "advancements.tobacco.chemist.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.chemist.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:nicotine_vial"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:secret_plans",
+  "rewards": {
+    "recipes": [
+      "tobacco:electronics_bench",
+      "tobacco:extraction_still",
+      "tobacco:filler",
+      "tobacco:glycerin",
+      "tobacco:vending_machine"
+    ]
+  }
+}

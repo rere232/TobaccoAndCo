@@ -1,0 +1,27 @@
+{
+  "type": "tobacco:processing",
+  "machine": "filler",
+  "inputs": [
+    {
+      "item": "tobacco:nicotine_vial"
+    },
+    {
+      "item": "tobacco:glycerin"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:disposable_puff",
+        "count": 1
+      }
+    }
+  ],
+  "time": 200
+}

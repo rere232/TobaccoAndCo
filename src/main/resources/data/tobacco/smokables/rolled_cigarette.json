@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:rolled_cigarette",
+  "family": "cigarette",
+  "nicotine": 8,
+  "harm": 2,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ]
+}

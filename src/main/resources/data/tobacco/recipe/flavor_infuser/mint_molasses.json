@@ -1,0 +1,24 @@
+{
+  "type": "tobacco:processing",
+  "machine": "flavor_infuser",
+  "inputs": [
+    {
+      "item": "tobacco:molasses"
+    },
+    {
+      "item": "tobacco:chopped_tobacco"
+    },
+    {
+      "item": "tobacco:mint"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:mint_molasses",
+        "count": 2
+      }
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:apple_molasses",
+    "tobacco:mint_molasses",
+    "tobacco:watermelon_molasses",
+    "tobacco:glow_berry_molasses",
+    "tobacco:chorus_molasses"
+  ]
+}

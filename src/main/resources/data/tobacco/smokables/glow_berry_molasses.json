@@ -1,0 +1,14 @@
+{
+  "item": "tobacco:glow_berry_molasses",
+  "family": "hookah",
+  "nicotine": 6,
+  "harm": 1,
+  "smoked": true,
+  "effects": [
+    {
+      "effect": "minecraft:night_vision",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ]
+}

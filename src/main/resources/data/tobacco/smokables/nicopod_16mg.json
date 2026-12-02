@@ -1,0 +1,16 @@
+{
+  "item": "tobacco:nicopod_16mg",
+  "family": "pouch",
+  "nicotine": 20,
+  "effects": [
+    {
+      "effect": "tobacco:concentration",
+      "duration": 240,
+      "amplifier": 2
+    }
+  ],
+  "flags": [
+    "bad_breath",
+    "water_ok"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "tobacco:trellis",
+    "tobacco:drying_rack",
+    "tobacco:rolling_table",
+    "tobacco:cigar_table",
+    "tobacco:pipe_workshop",
+    "tobacco:bar_counter",
+    "tobacco:tobacconist_counter",
+    "tobacco:drying_shed",
+    "tobacco:fermentation_barrel",
+    "tobacco:humidor",
+    "tobacco:screw_press",
+    "tobacco:wooden_vat",
+    "tobacco:germinator",
+    "tobacco:wine_cellar",
+    "tobacco:oak_aging_barrel",
+    "tobacco:dark_oak_aging_barrel",
+    "tobacco:cherry_aging_barrel",
+    "tobacco:birch_aging_barrel",
+    "tobacco:nether_aging_barrel",
+    "tobacco:keg"
+  ]
+}

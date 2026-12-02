@@ -1,0 +1,17 @@
+{
+  "name": "book.tobacco.almanac.a0",
+  "icon": "tobacco:barley_seeds",
+  "category": "tobacco:alcohol",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a0.p1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.tobacco.almanac.a0.p2"
+    }
+  ],
+  "advancement": "tobacco:cheers"
+}

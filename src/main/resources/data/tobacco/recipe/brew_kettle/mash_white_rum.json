@@ -1,0 +1,26 @@
+{
+  "type": "tobacco:processing",
+  "machine": "brew_kettle",
+  "inputs": [
+    {
+      "item": "minecraft:sugar_cane",
+      "count": 6
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "tobacco:mash",
+        "count": 1,
+        "components": {
+          "tobacco:target": "tobacco:white_rum"
+        }
+      }
+    }
+  ],
+  "time": 600,
+  "water": 1000
+}

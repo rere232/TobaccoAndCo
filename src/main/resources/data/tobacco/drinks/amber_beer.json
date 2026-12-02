@@ -1,0 +1,18 @@
+{
+  "item": "tobacco:amber_beer",
+  "family": "beer",
+  "alcohol": 7,
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "duration": 120,
+      "amplifier": 0
+    },
+    {
+      "effect": "tobacco:warmth",
+      "duration": 120,
+      "amplifier": 0
+    }
+  ],
+  "nicotine": 0
+}

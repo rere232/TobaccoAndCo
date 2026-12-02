@@ -1,0 +1,23 @@
+{
+  "type": "tobacco:station",
+  "station": "rolling_table",
+  "inputs": [
+    {
+      "type": "neoforge:components",
+      "items": "tobacco:chopped_tobacco",
+      "components": {
+        "tobacco:variety": "crimson"
+      }
+    },
+    {
+      "item": "tobacco:rolling_paper"
+    }
+  ],
+  "tools": [],
+  "result": {
+    "id": "tobacco:crimson_cigarette",
+    "count": 2
+  },
+  "accepts_filter": true,
+  "copy_components": true
+}

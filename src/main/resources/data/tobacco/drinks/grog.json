@@ -1,0 +1,21 @@
+{
+  "item": "tobacco:grog",
+  "family": "cocktail",
+  "alcohol": 12,
+  "effects": [
+    {
+      "effect": "tobacco:warmth",
+      "duration": 180,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 180,
+      "amplifier": 0
+    }
+  ],
+  "flags": [
+    "cocktail"
+  ],
+  "nicotine": 0
+}

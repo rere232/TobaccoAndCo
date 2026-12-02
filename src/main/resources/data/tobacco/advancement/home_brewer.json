@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:amber_beer"
+    },
+    "title": {
+      "translate": "advancements.tobacco.home_brewer.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.home_brewer.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:blonde_beer",
+              "tobacco:wheat_beer",
+              "tobacco:amber_beer",
+              "tobacco:stout",
+              "tobacco:ipa",
+              "tobacco:nether_beer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:yeast_mother"
+}
