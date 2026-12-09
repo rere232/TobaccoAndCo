@@ -1,0 +1,22 @@
+{
+  "chapter": "wellbeing",
+  "order": 4,
+  "icon": "tobacco:nicotine_patch",
+  "tasks": [
+    {
+      "advancement": "tobacco:week_without"
+    }
+  ],
+  "requires": [
+    "tobacco:helping_hand"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:golden_apple",
+        "count": 1
+      }
+    ],
+    "xp": 100
+  }
+}

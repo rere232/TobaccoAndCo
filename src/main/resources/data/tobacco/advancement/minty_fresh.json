@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:menthol_cigarette"
+    },
+    "title": {
+      "translate": "advancements.tobacco.minty_fresh.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.minty_fresh.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:menthol_cigarette",
+              "tobacco:menthol_snuff"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:secret_plans"
+}

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:mojito"
+    },
+    "title": {
+      "translate": "advancements.tobacco.shaken.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.shaken.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:mojito",
+              "tobacco:gin_tonic",
+              "tobacco:grog",
+              "tobacco:sailors_coffee"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:heart_of_run"
+}

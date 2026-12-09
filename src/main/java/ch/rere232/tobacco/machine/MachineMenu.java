@@ -49,12 +49,7 @@ public class MachineMenu extends AbstractContainerMenu {
             });
         }
 
-        if (spec.layout() == MachineSpec.Layout.STORAGE) {
-            int rows = (machineSlots + 8) / 9;
-            inventoryY = 18 + rows * 18 + 14;
-        } else {
-            inventoryY = 84;
-        }
+        inventoryY = inventoryY(spec, machineSlots);
         imageHeight = inventoryY + 82;
         for (int row = 0; row < 3; row++) {
             for (int col = 0; col < 9; col++) {
@@ -65,9 +60,30 @@ public class MachineMenu extends AbstractContainerMenu {
         addDataSlots(data);
     }
 
+    /** Y of the player inventory (its label sits 11 px above). */
+    public static int inventoryY(MachineSpec spec, int total) {
+        if (spec.layout() != MachineSpec.Layout.STORAGE) return 84;
+        if (spec.id().equals("vending_machine")) return 116;
+        if (spec.id().equals("humidor")) return 114;
+        return 18 + (total + 8) / 9 * 18 + 16;
+    }
+
     /** Slot positions (top-left of the 16x16 item area). */
     public static int[][] layout(MachineSpec spec, int total) {
         int[][] p = new int[total][2];
+        if (spec.id().equals("vending_machine")) {
+            // stock row, price slot, earnings row
+            for (int i = 0; i < ServiceBlockEntity.STOCK; i++) p[i] = new int[]{8 + i * 18, 20};
+            p[ServiceBlockEntity.PRICE_SLOT] = new int[]{80, 52};
+            for (int i = 0; i < ServiceBlockEntity.STOCK; i++) p[ServiceBlockEntity.CASH_START + i] = new int[]{8 + i * 18, 84};
+            return p;
+        }
+        if (spec.id().equals("humidor")) {
+            // 27 cigars, then the sponge slot
+            for (int i = 0; i < total - 1; i++) p[i] = new int[]{8 + (i % 9) * 18, 18 + (i / 9) * 18};
+            p[total - 1] = new int[]{8, 84};
+            return p;
+        }
         if (spec.layout() == MachineSpec.Layout.STORAGE) {
             for (int i = 0; i < total; i++) {
                 p[i][0] = 8 + (i % 9) * 18;
@@ -85,8 +101,10 @@ public class MachineMenu extends AbstractContainerMenu {
         };
         for (int i = 0; i < in; i++) p[i] = inPos[Math.min(i, inPos.length - 1)];
         int out = spec.outputs();
+        boolean still = spec.id().equals("pot_still") || spec.id().equals("distillation_column");
         for (int i = 0; i < out; i++) {
-            p[in + i] = out == 1 ? new int[]{116, 35} : new int[]{116 + (i / 2) * 18, 26 + (i % 2) * 18};
+            if (still) p[in + i] = new int[]{112 + i * 18, 35}; // side by side: room for the cut buttons below
+            else p[in + i] = out == 1 ? new int[]{116, 35} : new int[]{116 + (i / 2) * 18, 26 + (i % 2) * 18};
         }
         for (int i = 0; i < spec.upgradeSlots(); i++) p[in + out + i] = new int[]{152, 17 + i * 18};
         return p;
@@ -126,6 +144,21 @@ public class MachineMenu extends AbstractContainerMenu {
 
     public int extra(int i) {
         return data.get(9 + i);
+    }
+
+    public boolean active() {
+        return data.get(11) != 0;
+    }
+
+    public MachineBlockEntity.Status status() {
+        MachineBlockEntity.Status[] all = MachineBlockEntity.Status.values();
+        return all[Math.clamp(data.get(12), 0, all.length - 1)];
+    }
+
+    /** Direction the machine's front faces (north when the block has no facing). */
+    public net.minecraft.core.Direction facing() {
+        var state = be.getBlockState();
+        return state.hasProperty(MachineBlock.FACING) ? state.getValue(MachineBlock.FACING) : net.minecraft.core.Direction.NORTH;
     }
 
     @Override

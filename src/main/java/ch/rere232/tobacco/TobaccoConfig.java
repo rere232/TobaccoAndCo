@@ -55,6 +55,8 @@ public final class TobaccoConfig {
             .translation("tobacco.configuration.rain_mold_seconds").defineInRange("rain_mold_seconds", 60, 0, 100_000);
     public static final ModConfigSpec.DoubleValue FE_COST_MULTIPLIER = SERVER.comment("Multiplier on the FE consumption of every machine")
             .translation("tobacco.configuration.fe_cost_multiplier").defineInRange("fe_cost_multiplier", 1.0, 0.0, 100.0);
+    public static final ModConfigSpec.BooleanValue GIVE_QUEST_BOOK = SERVER.comment("Give every player a quest book the first time they join")
+            .translation("tobacco.configuration.give_quest_book").define("give_quest_book", true);
 
     static { SERVER.pop().push("alcohol"); }
 

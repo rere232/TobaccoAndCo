@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:aged_rum"
+    },
+    "title": {
+      "translate": "advancements.tobacco.pirates_treasure.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.pirates_treasure.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:aged_rum"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:heart_of_run",
+  "rewards": {
+    "experience": 50
+  }
+}

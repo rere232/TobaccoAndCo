@@ -1,0 +1,22 @@
+{
+  "chapter": "wellbeing",
+  "order": 7,
+  "icon": "tobacco:sobriety_notebook",
+  "tasks": [
+    {
+      "advancement": "tobacco:sobriety"
+    }
+  ],
+  "requires": [
+    "tobacco:morning_after"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:golden_apple",
+        "count": 1
+      }
+    ],
+    "xp": 100
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:golden_mug"
+    },
+    "title": {
+      "translate": "advancements.tobacco.quest_master.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.quest_master.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "tobacco:event",
+      "conditions": {
+        "event": "quest_master"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:field_notes",
+  "rewards": {
+    "experience": 300
+  }
+}

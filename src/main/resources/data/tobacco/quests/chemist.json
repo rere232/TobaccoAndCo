@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 14,
+  "icon": "tobacco:nicotine_vial",
+  "tasks": [
+    {
+      "advancement": "tobacco:chemist"
+    }
+  ],
+  "requires": [
+    "tobacco:its_electric"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:efficiency_module",
+        "count": 1
+      }
+    ],
+    "xp": 60
+  }
+}

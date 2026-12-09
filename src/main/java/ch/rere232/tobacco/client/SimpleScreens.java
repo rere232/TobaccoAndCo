@@ -5,17 +5,28 @@ import ch.rere232.tobacco.menu.StationMenu;
 
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.Slot;
 
 /** Workstation and case screens. */
-final class SimpleScreens {
+public final class SimpleScreens {
     private SimpleScreens() {}
 
-    static class Station extends AbstractContainerScreen<StationMenu> {
+    /** Manual workstations: 2x3 ingredient grid, arrow, result. */
+    public static class Station extends AbstractContainerScreen<StationMenu> {
+        /** Arrow between the grid and the result, relative to the screen. */
+        public static final Rect2i ARROW = new Rect2i(92, 35, 24, 17);
+        private final GuiTheme theme;
+
         Station(StationMenu menu, Inventory inv, Component title) {
             super(menu, inv, title);
+            this.theme = GuiTheme.of(menu.station);
+        }
+
+        public String station() {
+            return menu.station;
         }
 
         @Override
@@ -26,17 +37,29 @@ final class SimpleScreens {
 
         @Override
         protected void renderBg(GuiGraphics g, float partialTick, int mouseX, int mouseY) {
-            Gui.panel(g, leftPos, topPos, imageWidth, imageHeight);
+            int x = leftPos, y = topPos;
+            Gui.panel(g, theme, x, y, imageWidth, imageHeight);
+            Gui.inset(g, theme, x + 22, y + 16, 132, 55);
             for (int i = 0; i < menu.slots.size(); i++) {
                 Slot s = menu.slots.get(i);
-                if (i == StationMenu.RESULT) Gui.bigSlot(g, leftPos + s.x, topPos + s.y);
-                else Gui.slot(g, leftPos + s.x, topPos + s.y);
+                if (i == StationMenu.RESULT) Gui.bigSlot(g, theme, x + s.x, y + s.y);
+                else Gui.slot(g, theme, x + s.x, y + s.y);
             }
-            Gui.arrow(g, leftPos + 90, topPos + 35, 0);
+            boolean ready = menu.slots.get(StationMenu.RESULT).hasItem();
+            Gui.arrow(g, theme, x + ARROW.getX(), y + ARROW.getY(), ready ? 1f : 0f);
+        }
+
+        @Override
+        protected void renderLabels(GuiGraphics g, int mouseX, int mouseY) {
+            g.drawString(font, title, titleLabelX, titleLabelY, theme.title, false);
+            g.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, theme.text, false);
         }
     }
 
-    static class Case extends AbstractContainerScreen<CaseItem.Menu> {
+    /** Cigarette / cigar cases, snuff and snus boxes. */
+    public static class Case extends AbstractContainerScreen<CaseItem.Menu> {
+        private final GuiTheme theme = GuiTheme.of("case");
+
         Case(CaseItem.Menu menu, Inventory inv, Component title) {
             super(menu, inv, title);
             this.imageHeight = menu.inventoryY() + 82;
@@ -51,8 +74,14 @@ final class SimpleScreens {
 
         @Override
         protected void renderBg(GuiGraphics g, float partialTick, int mouseX, int mouseY) {
-            Gui.panel(g, leftPos, topPos, imageWidth, imageHeight);
-            for (Slot s : menu.slots) Gui.slot(g, leftPos + s.x, topPos + s.y);
+            Gui.panel(g, theme, leftPos, topPos, imageWidth, imageHeight);
+            for (Slot s : menu.slots) Gui.slot(g, theme, leftPos + s.x, topPos + s.y);
+        }
+
+        @Override
+        protected void renderLabels(GuiGraphics g, int mouseX, int mouseY) {
+            g.drawString(font, title, titleLabelX, titleLabelY, theme.title, false);
+            g.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, theme.text, false);
         }
     }
 }

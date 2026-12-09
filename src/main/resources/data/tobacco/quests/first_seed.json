@@ -1,0 +1,19 @@
+{
+  "chapter": "tobacco",
+  "order": 0,
+  "icon": "tobacco:virginia_seeds",
+  "tasks": [
+    {
+      "advancement": "tobacco:root"
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:bone_meal",
+        "count": 8
+      }
+    ],
+    "xp": 10
+  }
+}

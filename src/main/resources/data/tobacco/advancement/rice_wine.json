@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:sake"
+    },
+    "title": {
+      "translate": "advancements.tobacco.rice_wine.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.rice_wine.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:sake"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:yeast_mother"
+}

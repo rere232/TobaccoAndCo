@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 11,
+  "icon": "tobacco:tequila",
+  "tasks": [
+    {
+      "advancement": "tobacco:desert_spirit"
+    }
+  ],
+  "requires": [
+    "tobacco:perfect_cut"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:agave_pup",
+        "count": 2
+      }
+    ],
+    "xp": 50
+  }
+}

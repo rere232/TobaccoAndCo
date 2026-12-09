@@ -1,0 +1,100 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:criollo_seeds"
+    },
+    "title": {
+      "translate": "advancements.tobacco.seed_bank.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.seed_bank.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "virginia_seeds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:virginia_seeds"
+            ]
+          }
+        ]
+      }
+    },
+    "burley_seeds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:burley_seeds"
+            ]
+          }
+        ]
+      }
+    },
+    "oriental_seeds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:oriental_seeds"
+            ]
+          }
+        ]
+      }
+    },
+    "criollo_seeds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:criollo_seeds"
+            ]
+          }
+        ]
+      }
+    },
+    "rustica_seeds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:rustica_seeds"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "virginia_seeds"
+    ],
+    [
+      "burley_seeds"
+    ],
+    [
+      "oriental_seeds"
+    ],
+    [
+      "criollo_seeds"
+    ],
+    [
+      "rustica_seeds"
+    ]
+  ],
+  "parent": "tobacco:root",
+  "rewards": {
+    "experience": 50
+  }
+}

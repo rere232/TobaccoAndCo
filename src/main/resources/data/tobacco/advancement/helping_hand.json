@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:nicotine_gum"
+    },
+    "title": {
+      "translate": "advancements.tobacco.helping_hand.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.helping_hand.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "tobacco:nicotine_gum",
+            "tobacco:nicotine_patch"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:first_puff"
+}

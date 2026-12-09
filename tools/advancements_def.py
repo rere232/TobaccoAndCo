@@ -1,7 +1,8 @@
-"""The 54 advancements of sections 7 (tobacco, 30) and 16 (alcohol, 24).
+"""The 78 advancements: sections 7 (tobacco) and 16 (alcohol), plus extra milestones and the quest book.
 
 Each: id -> dict(parent, icon, frame, criterion, title (en, fr, de), desc (en, fr, de), reward, hidden).
-criterion: ("event", name) for the generic tobacco:event trigger, ("has", [items]) for inventory_changed,
+criterion: ("event", name) for the generic tobacco:event trigger, ("has", [items]) for inventory_changed (any of),
+("has_all", [items]) for one criterion per item (all required), ("consume", [items]), ("placed", block),
 ("quality_s", None), ("consume_tag", tag).
 reward: None, ("xp", n), ("tier", tier id) to unlock that tier's recipes, ("loot", table).
 """
@@ -141,4 +142,74 @@ adv("tipsy_captain", "cheers", "minecraft:oak_boat", ("event", "tipsy_captain"),
 adv("fire_and_flame", "fire_water", "minecraft:blaze_powder", ("event", "fire_and_flame"),
     ("All Fired Up", "Tout feu tout flamme", "Feuer und Flamme"), ("Catch fire drinking fire water", "S'enflammer en buvant de l'eau-de-feu", "Fange Feuer beim Trinken von Feuerwasser"), hidden=True)
 
-assert len(A) == 54, len(A)
+# ------------------------------------------------------------------ extra milestones (tobacco)
+OVERWORLD_SEEDS = SEEDS[:5]
+adv("seed_bank", "root", "tobacco:criollo_seeds", ("has_all", OVERWORLD_SEEDS),
+    ("Seed Bank", "Grainothèque", "Samenbank"), ("Collect the five Overworld tobacco seeds", "Réunir les cinq graines de tabac de l'Overworld",
+                                                 "Sammle die fünf Tabaksamen der Oberwelt"), reward=("xp", 50))
+adv("otherworldly", "seed_bank", "tobacco:crimson_seeds", ("has", ["tobacco:crimson_seeds", "tobacco:chorus_seeds"]),
+    ("Not From Around Here", "Venu d'ailleurs", "Nicht von hier"), ("Get a Nether or End tobacco seed", "Obtenir une graine de tabac du Nether ou de l'End",
+                                                                   "Erhalte einen Tabaksamen aus dem Nether oder dem End"))
+adv("pipe_dream", "fermented_patience", "tobacco:wooden_pipe", ("has", ["tobacco:bamboo_pipe", "tobacco:wooden_pipe", "tobacco:meerschaum_pipe"]),
+    ("Pipe Dream", "Rêve de fumée", "Pfeifentraum"), ("Carve a pipe at the pipe workshop", "Tailler une pipe à l'atelier de pipier",
+                                                      "Schnitze eine Pfeife in der Pfeifenwerkstatt"))
+adv("salt_of_the_earth", "fermented_patience", "tobacco:salt", ("has", ["tobacco:salt"]),
+    ("Salt of the Earth", "Le sel de la terre", "Salz der Erde"), ("Collect salt from a salt pan", "Récolter du sel dans un marais salant",
+                                                                   "Gewinne Salz in einer Salzpfanne"))
+adv("its_electric", "secret_plans", "tobacco:combustion_generator", ("has", ["tobacco:combustion_generator"]),
+    ("It's Electric", "Courant continu", "Unter Strom"), ("Craft a combustion generator", "Fabriquer un générateur à combustion",
+                                                          "Baue einen Verbrennungsgenerator"))
+adv("pack_of_twenty", "its_electric", "tobacco:cigarette_pack", ("has", ["tobacco:cigarette_pack", "tobacco:menthol_cigarette_pack", "tobacco:slim_cigarette_pack"]),
+    ("Pack of Twenty", "Paquet de vingt", "Zwanzigerpack"), ("Pack cigarettes with the packager", "Emballer des cigarettes avec l'emballeuse",
+                                                             "Verpacke Zigaretten mit der Verpackungsmaschine"))
+adv("minty_fresh", "secret_plans", "tobacco:menthol_cigarette", ("has", ["tobacco:menthol_cigarette", "tobacco:menthol_snuff"]),
+    ("Minty Fresh", "Fraîcheur mentholée", "Minzfrisch"), ("Make a menthol product", "Fabriquer un produit mentholé", "Stelle ein Mentholprodukt her"))
+adv("cloud_chaser", "chemist", "tobacco:e_cigarette", ("has", ["tobacco:e_cigarette"]),
+    ("Cloud Chaser", "Chasseur de nuages", "Wolkenjäger"), ("Build an e-cigarette", "Assembler une cigarette électronique", "Baue eine E-Zigarette"))
+adv("luxury_item", "chemist", "tobacco:luxury_cigar", ("has", ["tobacco:luxury_cigar"]),
+    ("Luxury Item", "Article de luxe", "Luxusartikel"), ("Age a cigar in the humidor", "Affiner un cigare dans l'humidor", "Lass eine Zigarre im Humidor reifen"))
+adv("helping_hand", "first_puff", "tobacco:nicotine_gum", ("consume", ["tobacco:nicotine_gum", "tobacco:nicotine_patch"]),
+    ("A Helping Hand", "Un coup de pouce", "Eine helfende Hand"), ("Use a nicotine gum or patch", "Utiliser une gomme ou un patch à la nicotine",
+                                                                  "Benutze einen Nikotinkaugummi oder ein Nikotinpflaster"))
+adv("no_smoking", "first_puff", "tobacco:no_smoking_sign", ("placed", "tobacco:no_smoking_sign"),
+    ("No Smoking", "Interdit de fumer", "Rauchen verboten"), ("Place a No Smoking sign", "Poser un panneau Interdit de fumer",
+                                                              "Stelle ein Rauchverbotsschild auf"))
+
+# ------------------------------------------------------------------ extra milestones (alcohol)
+BARRELS = [f"tobacco:{w}_aging_barrel" for w in ("oak", "dark_oak", "cherry", "birch", "nether")]
+adv("honey_wine", "yeast_mother", "tobacco:mead", ("has", ["tobacco:mead"]),
+    ("Honey Wine", "Vin de miel", "Honigwein"), ("Ferment a mead", "Fermenter un hydromel", "Vergäre einen Met"))
+adv("orchard_fresh", "yeast_mother", "tobacco:cider", ("has", ["tobacco:cider"]),
+    ("Orchard Fresh", "Fraîcheur du verger", "Frisch vom Obstgarten"), ("Ferment a cider", "Fermenter un cidre", "Vergäre einen Cidre"))
+adv("malted", "yeast_mother", "tobacco:malt", ("has", ["tobacco:malt"]),
+    ("Malted", "Maltage", "Gemälzt"), ("Turn sprouted barley into malt", "Transformer de l'orge germée en malt", "Verarbeite gekeimte Gerste zu Malz"))
+adv("rice_wine", "yeast_mother", "tobacco:sake", ("has", ["tobacco:sake"]),
+    ("Rice Wine", "Vin de riz", "Reiswein"), ("Brew sake", "Brasser du saké", "Braue Sake"))
+adv("barrel_bound", "winemaker", "tobacco:oak_aging_barrel", ("has", BARRELS),
+    ("Barrel Bound", "Mise en fût", "Ab ins Fass"), ("Craft an aging barrel", "Fabriquer un fût de vieillissement", "Baue ein Reifefass"))
+adv("cooper", "barrel_bound", "tobacco:nether_aging_barrel", ("has_all", BARRELS),
+    ("Cooper", "Tonnelier", "Böttcher"), ("Own all five aging barrels", "Posséder les cinq fûts de vieillissement", "Besitze alle fünf Reifefässer"),
+    frame="challenge", reward=("xp", 100))
+adv("bubbly", "sommelier", "tobacco:sparkling_wine", ("has", ["tobacco:sparkling_wine"]),
+    ("Bubbly", "Ça pétille", "Prickelnd"), ("Make sparkling wine at the bottler", "Faire un vin pétillant à l'embouteilleuse",
+                                            "Stelle Schaumwein in der Abfüllanlage her"))
+adv("desert_spirit", "heart_of_run", "tobacco:tequila", ("has", ["tobacco:tequila"]),
+    ("Desert Spirit", "Esprit du désert", "Wüstengeist"), ("Distil tequila", "Distiller de la tequila", "Brenne Tequila"))
+adv("pirates_treasure", "heart_of_run", "tobacco:aged_rum", ("has", ["tobacco:aged_rum"]),
+    ("Pirate's Treasure", "Trésor de pirate", "Piratenschatz"), ("Age a white rum for 10 days", "Vieillir un rhum blanc pendant 10 jours",
+                                                                 "Lagere einen weißen Rum 10 Tage"), reward=("xp", 50))
+adv("continuous_flow", "heart_of_run", "tobacco:distillation_column", ("has", ["tobacco:distillation_column"]),
+    ("Continuous Flow", "Flux continu", "Kontinuierlicher Fluss"), ("Build a distillation column", "Construire une colonne de distillation",
+                                                                    "Baue eine Destillationskolonne"))
+adv("shaken", "heart_of_run", "tobacco:mojito", ("has", ["tobacco:mojito", "tobacco:gin_tonic", "tobacco:grog", "tobacco:sailors_coffee"]),
+    ("Shaken, Not Stirred", "Au shaker", "Geschüttelt, nicht gerührt"), ("Mix a cocktail at the bar counter", "Préparer un cocktail au comptoir",
+                                                                          "Mixe einen Cocktail an der Theke"))
+
+# ------------------------------------------------------------------ quest book
+adv("field_notes", "root", "tobacco:quest_book", ("has", ["tobacco:quest_book"]),
+    ("Field Notes", "Carnet de terrain", "Feldnotizen"), ("Get a quest book", "Obtenir un carnet de quêtes", "Erhalte ein Questbuch"))
+adv("quest_master", "field_notes", "tobacco:golden_mug", ("event", "quest_master"),
+    ("Mission Accomplished", "Mission accomplie", "Mission erfüllt"), ("Claim every quest in the quest book", "Réclamer toutes les quêtes du carnet",
+                                                                       "Schließe jede Quest im Questbuch ab"), frame="challenge", reward=("xp", 300))
+
+assert len(A) == 78, len(A)

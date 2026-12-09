@@ -1,8 +1,6 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "tobacco:block/snus_press",
   "textures": {
-    "front": "tobacco:block/snus_press_front_on",
-    "side": "tobacco:block/snus_press_side",
-    "top": "tobacco:block/snus_press_top"
+    "0": "tobacco:block/snus_press_front_on"
   }
 }

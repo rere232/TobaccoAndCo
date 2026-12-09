@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 9,
+  "icon": "tobacco:tobacconist_counter",
+  "tasks": [
+    {
+      "advancement": "tobacco:tobacco_shop"
+    }
+  ],
+  "requires": [
+    "tobacco:patience"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:emerald",
+        "count": 5
+      }
+    ],
+    "xp": 30
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 7,
+  "icon": "tobacco:red_grapes",
+  "tasks": [
+    {
+      "advancement": "tobacco:winemaker"
+    }
+  ],
+  "requires": [
+    "tobacco:yeast"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:wine_glass",
+        "count": 4
+      }
+    ],
+    "xp": 30
+  }
+}

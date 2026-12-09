@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 14,
+  "icon": "tobacco:sparkling_wine",
+  "tasks": [
+    {
+      "advancement": "tobacco:bubbly"
+    }
+  ],
+  "requires": [
+    "tobacco:winemaker"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:cork",
+        "count": 8
+      }
+    ],
+    "xp": 50
+  }
+}

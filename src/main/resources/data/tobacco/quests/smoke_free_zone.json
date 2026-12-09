@@ -1,0 +1,22 @@
+{
+  "chapter": "wellbeing",
+  "order": 1,
+  "icon": "tobacco:no_smoking_sign",
+  "tasks": [
+    {
+      "advancement": "tobacco:no_smoking"
+    }
+  ],
+  "requires": [
+    "tobacco:tidy_habits"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:honey_bottle",
+        "count": 2
+      }
+    ],
+    "xp": 20
+  }
+}

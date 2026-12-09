@@ -1,0 +1,22 @@
+{
+  "chapter": "wellbeing",
+  "order": 5,
+  "icon": "tobacco:withdrawal_notebook",
+  "tasks": [
+    {
+      "advancement": "tobacco:free"
+    }
+  ],
+  "requires": [
+    "tobacco:week_without"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:diamond",
+        "count": 3
+      }
+    ],
+    "xp": 200
+  }
+}

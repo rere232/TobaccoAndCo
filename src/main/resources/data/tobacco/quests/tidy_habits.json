@@ -1,0 +1,21 @@
+{
+  "chapter": "wellbeing",
+  "order": 0,
+  "icon": "tobacco:ashtray",
+  "tasks": [
+    {
+      "item": "tobacco:ashtray",
+      "count": 1,
+      "consume": false
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:bone_meal",
+        "count": 8
+      }
+    ],
+    "xp": 10
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 15,
+  "icon": "tobacco:e_cigarette",
+  "tasks": [
+    {
+      "advancement": "tobacco:cloud_chaser"
+    }
+  ],
+  "requires": [
+    "tobacco:chemist"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:e_liquid",
+        "count": 4
+      }
+    ],
+    "xp": 40
+  }
+}

@@ -236,24 +236,30 @@ def bottle(glass=0xA8D8E8, cork=0xB8865A, liquid=None, shape="bottle"):
     return s
 
 
-def cigarette(paper=0xF3EEE2, tip=0xD9A35B, ember=0xFF6A1A, tip_len=3, length=12, thick=2, band=None):
+def cigarette(paper=0xFBF8F0, tip=0xE0903A, ember=0xFF6A1A, tip_len=3, length=11, thick=3, band=None, speckle=True):
+    """Diagonal cigarette, bright paper: highlight row, body row(s), soft shadow row; cork filter with speckles."""
+    rnd = random.Random(length * 7 + tip_len)
     s = Sprite()
     for k in range(length):
         x, y = 2 + k, 13 - k
         for w in range(thick):
+            light = 1.06 if w == 0 else (0.9 if w == thick - 1 and thick > 2 else 1.0)
             if k < tip_len:
-                c = tip if w == 0 else shade(tip, 0.8)
+                c = shade(tip, light)
+                if speckle and rnd.random() < 0.35:
+                    c = shade(tip, 1.22 if rnd.random() < 0.5 else 0.82)
             else:
-                c = paper if w == 0 else shade(paper, 0.85)
-                if band and tip_len <= k < tip_len + 1:
-                    c = band if w == 0 else shade(band, 0.8)
+                c = shade(paper, light)
+                if band and k == tip_len:
+                    c = shade(band, light)
             s.put(x + w, y, c)
+    # glowing end: ember, then a single ash pixel
     ex, ey = 2 + length, 13 - length
     if ember:
-        s.put(ex, ey + 1, ember)
-        s.put(ex + 1, ey + 1, shade(ember, 0.75))
-        s.put(ex + 1, ey, 0x8A8A8A)
-    return s.outline(0x4A4136)
+        for w in range(thick - 1):
+            s.put(ex + w, ey + 1, ember if w == 0 else 0xFFC04A)
+        s.put(ex, ey, 0xB8B0A8)
+    return s.outline(0x5A4636)
 
 
 def cigar(body=0x7A4A24, band=0xD4AF37, length=11, end=0x5A3418):

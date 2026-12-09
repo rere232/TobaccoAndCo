@@ -8,6 +8,8 @@ import ch.rere232.tobacco.command.TobaccoCommand;
 import ch.rere232.tobacco.network.ModNetwork;
 import ch.rere232.tobacco.nicotine.NicotineSystem;
 import ch.rere232.tobacco.product.ProductManager;
+import ch.rere232.tobacco.quest.QuestManager;
+import ch.rere232.tobacco.quest.QuestSystem;
 import ch.rere232.tobacco.registry.ModAttachments;
 import ch.rere232.tobacco.registry.ModBlockEntities;
 import ch.rere232.tobacco.registry.ModBlocks;
@@ -73,10 +75,12 @@ public class TobaccoMod {
         NeoForge.EVENT_BUS.register(MobEvents.class);
         NeoForge.EVENT_BUS.register(TradeEvents.class);
         NeoForge.EVENT_BUS.register(VillageInjection.class);
+        NeoForge.EVENT_BUS.register(QuestSystem.class);
         NeoForge.EVENT_BUS.addListener((RegisterCommandsEvent e) -> TobaccoCommand.register(e.getDispatcher()));
         NeoForge.EVENT_BUS.addListener((AddReloadListenerEvent e) -> {
             e.addListener(ProductManager.SMOKABLES);
             e.addListener(ProductManager.DRINKS);
+            e.addListener(QuestManager.INSTANCE);
         });
     }
 

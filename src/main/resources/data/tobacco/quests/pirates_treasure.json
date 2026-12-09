@@ -1,0 +1,23 @@
+{
+  "chapter": "cellar",
+  "order": 15,
+  "icon": "tobacco:aged_rum",
+  "tasks": [
+    {
+      "advancement": "tobacco:pirates_treasure"
+    }
+  ],
+  "requires": [
+    "tobacco:barrel_bound",
+    "tobacco:perfect_cut"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:gold_ingot",
+        "count": 4
+      }
+    ],
+    "xp": 60
+  }
+}

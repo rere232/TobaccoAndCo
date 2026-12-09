@@ -1,0 +1,24 @@
+{
+  "chapter": "cellar",
+  "order": 10,
+  "icon": "tobacco:vodka",
+  "tasks": [
+    {
+      "item": "tobacco:vodka",
+      "count": 2,
+      "consume": true
+    }
+  ],
+  "requires": [
+    "tobacco:perfect_cut"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:juniper_berries",
+        "count": 8
+      }
+    ],
+    "xp": 40
+  }
+}

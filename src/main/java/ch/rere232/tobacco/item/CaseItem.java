@@ -79,11 +79,12 @@ public class CaseItem extends Item {
             NonNullList<ItemStack> list = NonNullList.withSize(cap, ItemStack.EMPTY);
             stack.getOrDefault(DataComponents.CONTAINER, ItemContainerContents.EMPTY).copyInto(list);
             for (int i = 0; i < cap; i++) container.setItem(i, list.get(i));
-            this.rows = (cap + 9) / 10;
+            this.rows = (cap + 8) / 9;
             for (int i = 0; i < cap; i++) {
-                int perRow = Math.min(cap, 10);
-                int rowStart = 88 - perRow * 8;
-                addSlot(new Slot(container, i, rowStart + (i % 10) * 16, 18 + (i / 10) * 18) {
+                // 9 per row, each row centred
+                int inRow = Math.min(9, cap - (i / 9) * 9);
+                int rowStart = 88 - inRow * 9 + 1;
+                addSlot(new Slot(container, i, rowStart + (i % 9) * 18, 18 + (i / 9) * 18) {
                     @Override
                     public boolean mayPlace(ItemStack s) {
                         return item != null && s.is(item.accepts);

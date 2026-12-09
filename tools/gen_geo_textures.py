@@ -22,7 +22,7 @@ PAPER, TIP, EMBER, ASH, WRAPPER, BAND, TIN, LID, LABEL, PLASTIC, LED, GLASS, LIQ
 GLOWING = (EMBER, LED)
 
 DEFAULT = {
-    PAPER: (0xF3EEE2, "paper"), TIP: (0xD9A35B, "speckle"), EMBER: (0xFF6A1A, "ember"), ASH: (0x9A9A9A, "speckle"),
+    PAPER: (0xFBF8F0, "paper"), TIP: (0xD9A35B, "speckle"), EMBER: (0xFF6A1A, "ember"), ASH: (0x9A9A9A, "speckle"),
     WRAPPER: (0x7A4A24, "leaf"), BAND: (0xC0392B, "band"), TIN: (0xB8BEC4, "metal"), LID: (0xD0D6DC, "metal"),
     LABEL: (0xE8E0C8, "label"), PLASTIC: (0x2A2A30, "plain"), LED: (0x6AD0FF, "ember"), GLASS: (0xB8E0EA, "glass"),
     LIQUID: (0xC27A2E, "liquid"), WOOD: (0x7A4A24, "wood"), DARK: (0x2A2420, "plain"), POUCH: (0xF4F0E8, "fabric"),

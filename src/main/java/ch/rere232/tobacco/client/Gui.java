@@ -1,53 +1,76 @@
 package ch.rere232.tobacco.client;
 
+import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.network.chat.Component;
 
-/** Vanilla-looking panels and slots drawn with fills (no texture needed per machine). */
+/** Themed drawing helpers: panels, insets and gauges are nine-sliced GUI sprites, fills are tiled. */
 final class Gui {
     private Gui() {}
 
-    static void panel(GuiGraphics g, int x, int y, int w, int h) {
-        g.fill(x + 1, y + 1, x + w - 1, y + h - 1, 0xFFC6C6C6);
-        g.fill(x + 1, y, x + w - 1, y + 2, 0xFFFFFFFF);
-        g.fill(x, y + 1, x + 2, y + h - 1, 0xFFFFFFFF);
-        g.fill(x + 1, y + h - 2, x + w - 1, y + h, 0xFF555555);
-        g.fill(x + w - 2, y + 1, x + w, y + h - 1, 0xFF555555);
-        g.fill(x + 2, y + 2, x + w - 2, y + h - 2, 0xFFC6C6C6);
+    static void panel(GuiGraphics g, GuiTheme t, int x, int y, int w, int h) {
+        g.blitSprite(t.sprite("panel"), x, y, w, h);
     }
 
-    static void slot(GuiGraphics g, int x, int y) {
-        g.fill(x - 1, y - 1, x + 17, y + 17, 0xFF8B8B8B);
-        g.fill(x - 1, y - 1, x + 17, y, 0xFF373737);
-        g.fill(x - 1, y - 1, x, y + 17, 0xFF373737);
-        g.fill(x - 1, y + 16, x + 17, y + 17, 0xFFFFFFFF);
-        g.fill(x + 16, y - 1, x + 17, y + 17, 0xFFFFFFFF);
+    /** Sunken area grouping the working part of a screen. */
+    static void inset(GuiGraphics g, GuiTheme t, int x, int y, int w, int h) {
+        g.blitSprite(t.sprite("inset"), x, y, w, h);
     }
 
-    static void bigSlot(GuiGraphics g, int x, int y) {
-        g.fill(x - 5, y - 5, x + 21, y + 21, 0xFF8B8B8B);
-        g.fill(x - 5, y - 5, x + 21, y - 4, 0xFF373737);
-        g.fill(x - 5, y - 5, x - 4, y + 21, 0xFF373737);
-        g.fill(x - 5, y + 20, x + 21, y + 21, 0xFFFFFFFF);
-        g.fill(x + 20, y - 5, x + 21, y + 21, 0xFFFFFFFF);
+    /** Slot frame around the 16x16 item area at (x, y). */
+    static void slot(GuiGraphics g, GuiTheme t, int x, int y) {
+        g.blitSprite(t.sprite("slot"), x - 1, y - 1, 18, 18);
     }
 
-    /** Vertical gauge filling from the bottom. */
-    static void bar(GuiGraphics g, int x, int y, int w, int h, float fill, int color) {
-        g.fill(x, y, x + w, y + h, 0xFF373737);
-        int filled = Math.round((h - 2) * Math.clamp(fill, 0f, 1f));
-        g.fill(x + 1, y + h - 1 - filled, x + w - 1, y + h - 1, color);
+    /** Large result slot around the 16x16 item area at (x, y). */
+    static void bigSlot(GuiGraphics g, GuiTheme t, int x, int y) {
+        g.blitSprite(t.sprite("slot_large"), x - 5, y - 5, 26, 26);
     }
 
-    /** Progress arrow pointing right. */
-    static void arrow(GuiGraphics g, int x, int y, float progress) {
-        int w = 22;
-        g.fill(x, y + 5, x + 15, y + 10, 0xFF8B8B8B);
-        for (int i = 0; i < 7; i++) g.fill(x + 15 + i, y + i, x + 16 + i, y + 15 - i, 0xFF8B8B8B);
-        int px = Math.round(w * Math.clamp(progress, 0f, 1f));
-        for (int col = 0; col < px; col++) {
-            int top = col < 15 ? 5 : col - 15;
-            int bottom = col < 15 ? 10 : 15 - (col - 15);
-            g.fill(x + col, y + top, x + col + 1, y + bottom, 0xFFFFFFFF);
+    /** Progress arrow (24x17) pointing right. */
+    static void arrow(GuiGraphics g, GuiTheme t, int x, int y, float progress) {
+        g.blitSprite(t.sprite("arrow"), x, y, 24, 17);
+        int w = Math.round(24 * Math.clamp(progress, 0f, 1f));
+        if (w > 0) g.blitSprite(t.sprite("arrow_full"), 24, 17, 0, 0, x, y, w, 17);
+    }
+
+    /** Vertical gauge filling from the bottom; (x, y, w, h) is the outer frame. */
+    static void gauge(GuiGraphics g, GuiTheme t, int x, int y, int w, int h, float fill, String fillSprite) {
+        g.blitSprite(t.sprite("gauge"), x, y, w, h);
+        int inner = h - 4;
+        int filled = Math.round(inner * Math.clamp(fill, 0f, 1f));
+        if (filled > 0) g.blitSprite(GuiTheme.common(fillSprite), x + 2, y + 2 + inner - filled, w - 4, filled);
+        // scale marks
+        for (int i = 1; i < 4; i++) {
+            int my = y + 2 + inner * i / 4;
+            g.fill(x + w - 4, my, x + w - 2, my + 1, 0x66000000);
         }
+    }
+
+    /** Horizontal gauge filling from the left. */
+    static void hGauge(GuiGraphics g, GuiTheme t, int x, int y, int w, int h, float fill, String fillSprite) {
+        g.blitSprite(t.sprite("gauge"), x, y, w, h);
+        int inner = w - 4;
+        int filled = Math.round(inner * Math.clamp(fill, 0f, 1f));
+        if (filled > 0) g.blitSprite(GuiTheme.common(fillSprite), x + 2, y + 2, filled, h - 4);
+    }
+
+    /** Burn indicator (14x14), lit from the bottom. */
+    static void flame(GuiGraphics g, int x, int y, float fill) {
+        g.blitSprite(GuiTheme.common("flame"), x, y, 14, 14);
+        int h = Math.round(14 * Math.clamp(fill, 0f, 1f));
+        if (h > 0) g.blitSprite(GuiTheme.common("flame_full"), 14, 14, 0, 14 - h, x, y + 14 - h, 14, h);
+    }
+
+    static void label(GuiGraphics g, Font font, GuiTheme t, Component text, int x, int y) {
+        g.drawString(font, text, x, y, t.text, false);
+    }
+
+    static void centered(GuiGraphics g, Font font, GuiTheme t, Component text, int cx, int y) {
+        g.drawString(font, text, cx - font.width(text) / 2, y, t.text, false);
+    }
+
+    static boolean in(int mx, int my, int x, int y, int w, int h) {
+        return mx >= x && mx < x + w && my >= y && my < y + h;
     }
 }

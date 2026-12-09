@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 13,
+  "icon": "tobacco:cigarette_pack",
+  "tasks": [
+    {
+      "advancement": "tobacco:pack_of_twenty"
+    }
+  ],
+  "requires": [
+    "tobacco:its_electric"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:cigarette_case",
+        "count": 1
+      }
+    ],
+    "xp": 40
+  }
+}

@@ -159,6 +159,8 @@ public final class ModItems {
     public static final DeferredItem<SimpleItems.Magnifier> MAGNIFIER = ITEMS.register("magnifier", () -> new SimpleItems.Magnifier(p()));
     public static final DeferredItem<SimpleItems.Notebook> WITHDRAWAL_NOTEBOOK = ITEMS.register("withdrawal_notebook", () -> new SimpleItems.Notebook(p(), false));
     public static final DeferredItem<SimpleItems.Notebook> SOBRIETY_NOTEBOOK = ITEMS.register("sobriety_notebook", () -> new SimpleItems.Notebook(p(), true));
+    public static final DeferredItem<ch.rere232.tobacco.quest.QuestBookItem> QUEST_BOOK = ITEMS.register("quest_book",
+            () -> new ch.rere232.tobacco.quest.QuestBookItem(p()));
 
     // ================================================================== alcohol: agriculture & ingredients (section 13)
 

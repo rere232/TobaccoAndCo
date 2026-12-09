@@ -1,4 +1,4 @@
-"""Advancements (sections 7 and 16) and their reward loot tables.
+"""Advancements (sections 7 and 16), their reward loot tables, and the quest book quests.
 
 Usage: python tools/gen_progression.py <resources dir>
 """
@@ -8,6 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from advancements_def import A  # noqa: E402
+from quests_def import CHAPTERS, Q  # noqa: E402
 from gen_recipes import build  # noqa: E402
 
 RES = Path(sys.argv[1])
@@ -28,7 +29,20 @@ for rid, obj, tier in build():
 MERGE = {"T1": ["T1"], "T2": ["T2"], "T3": ["T3"], "T4": ["T4"], "A1": ["A1"], "A2": ["A2"], "A3": ["A3", "A4", "A5"]}
 
 
+def criteria(kind, arg):
+    """-> (criteria dict, requirements)."""
+    if kind == "has_all":
+        crit = {i.split(":")[1]: criterion("has", [i]) for i in arg}
+        return crit, [[k] for k in crit]
+    return {"done": criterion(kind, arg)}, [["done"]]
+
+
 def criterion(kind, arg):
+    if kind == "consume":
+        return {"trigger": "minecraft:consume_item", "conditions": {"item": {"items": arg}}}
+    if kind == "placed":
+        return {"trigger": "minecraft:placed_block", "conditions": {"location": [
+            {"condition": "minecraft:location_check", "predicate": {"block": {"blocks": arg}}}]}}
     if kind == "event":
         return {"trigger": f"{NS}:event", "conditions": {"event": arg}}
     if kind == "has":
@@ -49,7 +63,8 @@ for aid, a in A.items():
                "show_toast": True, "announce_to_chat": True, "hidden": a["hidden"]}
     if a["parent"] is None:
         display["background"] = "minecraft:textures/block/farmland_moist.png"
-    obj = {"display": display, "criteria": {"done": criterion(kind, arg)}, "requirements": [["done"]]}
+    crit, req = criteria(kind, arg)
+    obj = {"display": display, "criteria": crit, "requirements": req}
     if a["parent"]:
         obj["parent"] = f"{NS}:{a['parent']}"
     reward = a["reward"]
@@ -69,3 +84,23 @@ for name, item in (("collector", "golden_cigarette_holder"), ("connoisseur", "go
           {"type": "minecraft:advancement_reward", "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": f"{NS}:{item}"}]}]})
 
 print(len(A), "advancements written")
+
+# quest book (tools/quests_def.py)
+QDIR = D / "quests"
+for old in QDIR.glob("*.json") if QDIR.exists() else []:
+    old.unlink()
+order = {c: 0 for c in CHAPTERS}
+for qid, q in Q.items():
+    tasks = []
+    for kind, target, *rest in q["tasks"]:
+        if kind == "adv":
+            tasks.append({"advancement": target})
+        else:
+            tasks.append({"item": target, "count": rest[0], "consume": kind == "deliver"})
+    obj = {"chapter": q["chapter"], "order": order[q["chapter"]], "icon": q["icon"], "tasks": tasks}
+    if q["requires"]:
+        obj["requires"] = q["requires"]
+    obj["rewards"] = {"items": [{"id": i, "count": c} for i, c in q["rewards"]], "xp": q["xp"]}
+    order[q["chapter"]] += 1
+    write(QDIR / f"{qid}.json", obj)
+print(len(Q), "quests written")

@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 5,
+  "icon": "tobacco:fermented_tobacco_leaf",
+  "tasks": [
+    {
+      "advancement": "tobacco:fermented_patience"
+    }
+  ],
+  "requires": [
+    "tobacco:out_to_dry"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:cigar_cutter",
+        "count": 1
+      }
+    ],
+    "xp": 30
+  }
+}

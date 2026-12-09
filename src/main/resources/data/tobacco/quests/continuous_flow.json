@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 13,
+  "icon": "tobacco:distillation_column",
+  "tasks": [
+    {
+      "advancement": "tobacco:continuous_flow"
+    }
+  ],
+  "requires": [
+    "tobacco:perfect_cut"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:speed_module",
+        "count": 1
+      }
+    ],
+    "xp": 60
+  }
+}

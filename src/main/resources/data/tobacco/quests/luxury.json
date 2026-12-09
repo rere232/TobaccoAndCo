@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 16,
+  "icon": "tobacco:luxury_cigar",
+  "tasks": [
+    {
+      "advancement": "tobacco:luxury_item"
+    }
+  ],
+  "requires": [
+    "tobacco:chemist"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:golden_cigar_cutter",
+        "count": 1
+      }
+    ],
+    "xp": 80
+  }
+}

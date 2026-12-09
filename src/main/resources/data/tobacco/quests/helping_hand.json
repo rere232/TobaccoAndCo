@@ -1,0 +1,19 @@
+{
+  "chapter": "wellbeing",
+  "order": 3,
+  "icon": "tobacco:nicotine_gum",
+  "tasks": [
+    {
+      "advancement": "tobacco:helping_hand"
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:mint_tea",
+        "count": 3
+      }
+    ],
+    "xp": 20
+  }
+}

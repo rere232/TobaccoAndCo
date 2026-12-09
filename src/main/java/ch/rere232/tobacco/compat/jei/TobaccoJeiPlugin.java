@@ -7,6 +7,8 @@ import java.util.List;
 import java.util.Map;
 
 import ch.rere232.tobacco.TobaccoMod;
+import ch.rere232.tobacco.client.MachineScreen;
+import ch.rere232.tobacco.client.SimpleScreens;
 import ch.rere232.tobacco.machine.MachineBlock;
 import ch.rere232.tobacco.recipe.ProcessingRecipe;
 import ch.rere232.tobacco.recipe.StationRecipe;
@@ -24,11 +26,15 @@ import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
 import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
+import mezz.jei.api.gui.handlers.IGuiClickableArea;
+import mezz.jei.api.gui.handlers.IGuiContainerHandler;
+import mezz.jei.api.registration.IGuiHandlerRegistration;
 import mezz.jei.api.registration.IRecipeCatalystRegistration;
 import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.IRecipeRegistration;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -104,6 +110,36 @@ public class TobaccoJeiPlugin implements IModPlugin {
         collectBlocks();
         STATION_TYPES.forEach((id, type) -> registration.addRecipeCatalyst(BLOCKS.get("station:" + id), type));
         MACHINE_TYPES.forEach((id, type) -> registration.addRecipeCatalyst(BLOCKS.get(id), type));
+    }
+
+    /** Click the progress arrow to see the recipes of that machine; keep the side panel clear of JEI. */
+    @Override
+    public void registerGuiHandlers(IGuiHandlerRegistration registration) {
+        registration.addGuiContainerHandler(MachineScreen.class, new IGuiContainerHandler<>() {
+            @Override
+            public List<Rect2i> getGuiExtraAreas(MachineScreen screen) {
+                return screen.extraAreas();
+            }
+
+            @Override
+            public java.util.Collection<IGuiClickableArea> getGuiClickableAreas(MachineScreen screen, double mouseX, double mouseY) {
+                collectBlocks();
+                RecipeType<Machine> type = MACHINE_TYPES.get(screen.machineId());
+                Rect2i a = screen.arrowArea();
+                if (type == null || a == null) return List.of();
+                return List.of(IGuiClickableArea.createBasic(a.getX(), a.getY(), a.getWidth(), a.getHeight(), type));
+            }
+        });
+        registration.addGuiContainerHandler(SimpleScreens.Station.class, new IGuiContainerHandler<>() {
+            @Override
+            public java.util.Collection<IGuiClickableArea> getGuiClickableAreas(SimpleScreens.Station screen, double mouseX, double mouseY) {
+                collectBlocks();
+                RecipeType<Station> type = STATION_TYPES.get(screen.station());
+                if (type == null) return List.of();
+                Rect2i a = SimpleScreens.Station.ARROW;
+                return List.of(IGuiClickableArea.createBasic(a.getX(), a.getY(), a.getWidth(), a.getHeight(), type));
+            }
+        });
     }
 
     private static List<ItemStack> stacks(SizedIngredient s) {

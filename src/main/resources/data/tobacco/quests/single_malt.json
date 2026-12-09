@@ -1,0 +1,23 @@
+{
+  "chapter": "cellar",
+  "order": 18,
+  "icon": "tobacco:single_malt",
+  "tasks": [
+    {
+      "advancement": "tobacco:single_malt"
+    }
+  ],
+  "requires": [
+    "tobacco:barrel_bound",
+    "tobacco:perfect_cut"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:diamond",
+        "count": 2
+      }
+    ],
+    "xp": 150
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:cigarette_pack"
+    },
+    "title": {
+      "translate": "advancements.tobacco.pack_of_twenty.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.pack_of_twenty.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:cigarette_pack",
+              "tobacco:menthol_cigarette_pack",
+              "tobacco:slim_cigarette_pack"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:its_electric"
+}

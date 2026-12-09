@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 11,
+  "icon": "tobacco:combustion_generator",
+  "tasks": [
+    {
+      "advancement": "tobacco:its_electric"
+    }
+  ],
+  "requires": [
+    "tobacco:secret_plans"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:copper_cable",
+        "count": 16
+      }
+    ],
+    "xp": 40
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "chapter": "wellbeing",
+  "order": 8,
+  "icon": "tobacco:mint_tea",
+  "tasks": [
+    {
+      "advancement": "tobacco:new_liver"
+    }
+  ],
+  "requires": [
+    "tobacco:sobriety"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:diamond",
+        "count": 3
+      }
+    ],
+    "xp": 200
+  }
+}

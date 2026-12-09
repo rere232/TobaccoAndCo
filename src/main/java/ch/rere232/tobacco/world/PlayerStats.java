@@ -19,6 +19,10 @@ public class PlayerStats {
     private final Set<String> drinks = new HashSet<>();
     private final Set<String> wines = new HashSet<>();
     private final Set<String> cocktails = new HashSet<>();
+    /** Quest book: rewards already claimed, and quests the player was told are ready. */
+    private final Set<String> claimedQuests = new HashSet<>();
+    private final Set<String> notifiedQuests = new HashSet<>();
+    private boolean questBookGiven;
     private int ashtrayUses;
     private int buttFires;
     private long lastCigar = -1;
@@ -34,6 +38,13 @@ public class PlayerStats {
     public int addAshtrayUse() { return ++ashtrayUses; }
     public int addButtFire() { return ++buttFires; }
     public int productCount() { return products.size(); }
+
+    public boolean questClaimed(String id) { return claimedQuests.contains(id); }
+    public void claimQuest(String id) { claimedQuests.add(id); }
+    /** Returns true the first time it is called for a quest. */
+    public boolean notifyQuest(String id) { return notifiedQuests.add(id); }
+    public boolean questBookGiven() { return questBookGiven; }
+    public void setQuestBookGiven() { questBookGiven = true; }
 
     public long lastCigar() { return lastCigar; }
     public void setLastCigar(long t) { lastCigar = t; }
@@ -65,6 +76,9 @@ public class PlayerStats {
         t.put("drinks", list(drinks));
         t.put("wines", list(wines));
         t.put("cocktails", list(cocktails));
+        t.put("claimed_quests", list(claimedQuests));
+        t.put("notified_quests", list(notifiedQuests));
+        t.putBoolean("quest_book_given", questBookGiven);
         t.putInt("ashtray_uses", ashtrayUses);
         t.putInt("butt_fires", buttFires);
         t.putLong("last_cigar", lastCigar);
@@ -78,6 +92,9 @@ public class PlayerStats {
         read(t, "drinks", s.drinks);
         read(t, "wines", s.wines);
         read(t, "cocktails", s.cocktails);
+        read(t, "claimed_quests", s.claimedQuests);
+        read(t, "notified_quests", s.notifiedQuests);
+        s.questBookGiven = t.getBoolean("quest_book_given");
         s.ashtrayUses = t.getInt("ashtray_uses");
         s.buttFires = t.getInt("butt_fires");
         s.lastCigar = t.contains("last_cigar") ? t.getLong("last_cigar") : -1;

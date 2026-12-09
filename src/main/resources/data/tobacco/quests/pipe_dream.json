@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 7,
+  "icon": "tobacco:wooden_pipe",
+  "tasks": [
+    {
+      "advancement": "tobacco:pipe_dream"
+    }
+  ],
+  "requires": [
+    "tobacco:patience"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:honey_pipe_tobacco",
+        "count": 4
+      }
+    ],
+    "xp": 30
+  }
+}

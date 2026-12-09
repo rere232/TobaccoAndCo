@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 1,
+  "icon": "tobacco:green_tobacco_leaf",
+  "tasks": [
+    {
+      "advancement": "tobacco:green_thumb"
+    }
+  ],
+  "requires": [
+    "tobacco:first_seed"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:rolling_paper",
+        "count": 8
+      }
+    ],
+    "xp": 15
+  }
+}

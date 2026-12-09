@@ -1,8 +1,6 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "tobacco:block/bottler",
   "textures": {
-    "front": "tobacco:block/bottler_front_on",
-    "side": "tobacco:block/bottler_side",
-    "top": "tobacco:block/bottler_top"
+    "0": "tobacco:block/bottler_front_on"
   }
 }

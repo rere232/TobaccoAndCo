@@ -1,0 +1,22 @@
+{
+  "chapter": "wellbeing",
+  "order": 2,
+  "icon": "tobacco:cigarette_butt",
+  "tasks": [
+    {
+      "advancement": "tobacco:good_citizen"
+    }
+  ],
+  "requires": [
+    "tobacco:tidy_habits"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:emerald",
+        "count": 4
+      }
+    ],
+    "xp": 100
+  }
+}

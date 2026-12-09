@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 17,
+  "icon": "tobacco:grand_cru",
+  "tasks": [
+    {
+      "advancement": "tobacco:grand_cru"
+    }
+  ],
+  "requires": [
+    "tobacco:barrel_bound"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:diamond",
+        "count": 2
+      }
+    ],
+    "xp": 150
+  }
+}

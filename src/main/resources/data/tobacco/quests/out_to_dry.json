@@ -1,0 +1,28 @@
+{
+  "chapter": "tobacco",
+  "order": 2,
+  "icon": "tobacco:dried_tobacco_leaf",
+  "tasks": [
+    {
+      "item": "tobacco:dried_tobacco_leaf",
+      "count": 8,
+      "consume": true
+    }
+  ],
+  "requires": [
+    "tobacco:first_harvest"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:matches",
+        "count": 8
+      },
+      {
+        "id": "tobacco:filter",
+        "count": 8
+      }
+    ],
+    "xp": 20
+  }
+}

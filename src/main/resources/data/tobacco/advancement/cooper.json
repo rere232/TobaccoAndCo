@@ -1,0 +1,100 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:nether_aging_barrel"
+    },
+    "title": {
+      "translate": "advancements.tobacco.cooper.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.cooper.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "oak_aging_barrel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:oak_aging_barrel"
+            ]
+          }
+        ]
+      }
+    },
+    "dark_oak_aging_barrel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:dark_oak_aging_barrel"
+            ]
+          }
+        ]
+      }
+    },
+    "cherry_aging_barrel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:cherry_aging_barrel"
+            ]
+          }
+        ]
+      }
+    },
+    "birch_aging_barrel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:birch_aging_barrel"
+            ]
+          }
+        ]
+      }
+    },
+    "nether_aging_barrel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:nether_aging_barrel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "oak_aging_barrel"
+    ],
+    [
+      "dark_oak_aging_barrel"
+    ],
+    [
+      "cherry_aging_barrel"
+    ],
+    [
+      "birch_aging_barrel"
+    ],
+    [
+      "nether_aging_barrel"
+    ]
+  ],
+  "parent": "tobacco:barrel_bound",
+  "rewards": {
+    "experience": 100
+  }
+}

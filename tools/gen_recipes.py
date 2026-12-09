@@ -115,6 +115,7 @@ shaped("rolling_table", ["PP", "##", "##"], {"P": "minecraft:paper", "#": "#mine
 shaped("mortar", [" S", "C ", "CC"], {"S": "minecraft:stick", "C": "minecraft:cobblestone"}, "mortar", tier="T1")
 shaped("ashtray", ["B B", "BBB"], {"B": "minecraft:brick"}, "ashtray", tier="T1")
 shaped("magnifier", [" G", "S "], {"G": "minecraft:glass_pane", "S": "minecraft:stick"}, "magnifier", tier="T1", category="tools")
+shapeless("quest_book", ["minecraft:book", "#c:seeds"], "quest_book", 1, category="misc")
 shapeless("menthol_snuff", ["snuff", "mint"], "menthol_snuff", 1, "T1")
 shapeless("mint_tea", [WATER_BOTTLE, "mint"], "mint_tea", 1, "T1")
 shaped("trellis", ["S S", "TST", "S S"], {"S": "minecraft:stick", "T": "minecraft:string"}, "trellis", 2, "A1")

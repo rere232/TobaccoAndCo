@@ -102,6 +102,7 @@ ACCESSORIES = {
     "magnifier": ("Magnifier", "Loupe", "Lupe"),
     "withdrawal_notebook": ("Withdrawal Notebook", "Carnet de sevrage", "Entzugsheft"),
     "sobriety_notebook": ("Sobriety Notebook", "Carnet de sobriété", "Nüchternheitsheft"),
+    "quest_book": ("Quest Book", "Carnet de quêtes", "Questbuch"),
 }
 
 ALCOHOL_ITEMS = {

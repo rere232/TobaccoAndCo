@@ -1,6 +1,7 @@
 """All translations (en_us, fr_fr, de_de). French is the reference language of the spec."""
 import content as C
 from advancements_def import A as ADVANCEMENTS
+from quests_def import CHAPTERS as QUEST_CHAPTERS, Q as QUESTS
 
 NS = "tobacco"
 EN, FR, DE = {}, {}, {}
@@ -134,7 +135,7 @@ t("commands.tobacco.reset", "Reset data for %s player(s)", "Données réinitiali
 # ------------------------------------------------------------------ GUI
 G = {
     "crank": ("Crank", "Manivelle", "Kurbel"),
-    "crank_hint": ("Sneak + right-click the block to work it", "Accroupi + clic droit sur le bloc pour travailler", "Schleichen + Rechtsklick zum Arbeiten"),
+    "crank_hint": ("Click to work the machine by hand (or sneak + right-click the block)", "Cliquez pour actionner la machine à la main (ou accroupi + clic droit sur le bloc)", "Klicken, um die Maschine von Hand zu betreiben (oder Schleichen + Rechtsklick auf den Block)"),
     "energy": ("%s / %s FE", "%s / %s FE", "%s / %s FE"),
     "water": ("Water: %s / %s mB", "Eau : %s / %s mB", "Wasser: %s / %s mB"),
     "burn": ("Burning: %s%%", "Combustion : %s %%", "Brennt: %s %%"),
@@ -155,7 +156,69 @@ G = {
     "face.input": ("Input", "Entrée", "Eingang"),
     "face.output": ("Output", "Sortie", "Ausgang"),
     "face.both": ("Both", "Les deux", "Beides"),
-    "face_tooltip": ("%s face: %s", "Face %s : %s", "Seite %s: %s"),
+    "face.none.desc": ("Closed to hoppers and pipes", "Fermée aux entonnoirs et tuyaux", "Für Trichter und Rohre geschlossen"),
+    "face.input.desc": ("Hoppers and pipes can insert items here", "Entonnoirs et tuyaux peuvent insérer ici", "Trichter und Rohre können hier einfügen"),
+    "face.output.desc": ("Finished items can be pulled out here", "Les produits finis peuvent être extraits ici", "Fertige Gegenstände können hier entnommen werden"),
+    "face.both.desc": ("Insert ingredients and pull products here", "Insérer les ingrédients et extraire les produits ici", "Zutaten einfügen und Produkte entnehmen"),
+    "side_tooltip": ("%s side (%s): %s", "Côté %s (%s) : %s", "Seite %s (%s): %s"),
+    "side.front": ("front", "avant", "vorne"),
+    "side.back": ("back", "arrière", "hinten"),
+    "side.left": ("left", "gauche", "links"),
+    "side.right": ("right", "droit", "rechts"),
+    "side.top": ("top", "haut", "oben"),
+    "side.bottom": ("bottom", "bas", "unten"),
+    "side.front.short": ("F", "Av", "V"),
+    "side.back.short": ("B", "Ar", "H"),
+    "side.left.short": ("L", "G", "L"),
+    "side.right.short": ("R", "D", "R"),
+    "side.top.short": ("T", "H", "O"),
+    "side.bottom.short": ("Bo", "B", "U"),
+    "sides": ("Sides", "Côtés", "Seiten"),
+    "redstone": ("Redstone", "Redstone", "Redstone"),
+    "redstone.always.desc": ("Runs whatever the redstone signal", "Fonctionne quel que soit le signal", "Läuft unabhängig vom Signal"),
+    "redstone.high.desc": ("Runs only while powered by redstone", "Fonctionne seulement avec un signal redstone", "Läuft nur mit Redstone-Signal"),
+    "redstone.low.desc": ("Stops while powered by redstone", "S'arrête quand elle reçoit un signal redstone", "Stoppt bei Redstone-Signal"),
+    "click_to_change": ("Click to change", "Cliquez pour changer", "Klicken zum Ändern"),
+    "energy_title": ("Energy", "Énergie", "Energie"),
+    "energy_usage": ("Uses %s FE/t while working", "Consomme %s FE/t en marche", "Verbraucht %s FE/t im Betrieb"),
+    "progress": ("Progress: %s%%", "Progression : %s %%", "Fortschritt: %s %%"),
+    "upgrade_slot": ("Upgrade slot", "Emplacement d'amélioration", "Upgrade-Platz"),
+    "upgrade_speed": ("Speed module: x2 speed, x3 FE", "Module de vitesse : vitesse x2, FE x3", "Geschwindigkeitsmodul: Tempo x2, FE x3"),
+    "upgrade_efficiency": ("Efficiency module: -30% FE", "Module d'efficacité : -30 % de FE", "Effizienzmodul: -30 % FE"),
+    "sponge": ("Wet sponge", "Éponge mouillée", "Nasser Schwamm"),
+    "humidity_hint": ("Cigars age between 60% and 75%. FE keeps it there; a wet sponge refreshes it once.",
+                      "Les cigares vieillissent entre 60 et 75 %. Le FE la maintient ; une éponge mouillée la remonte une fois.",
+                      "Zigarren reifen zwischen 60 und 75 %. FE hält sie dort; ein nasser Schwamm hebt sie einmal an."),
+    "cut_help": ("Collect once the needle enters the green heart, cut before it leaves it.",
+                 "Récoltez quand l'aiguille entre dans le cœur vert, coupez avant qu'elle n'en sorte.",
+                 "Auffangen, wenn die Nadel den grünen Mittellauf erreicht, vor dem Verlassen abtrennen."),
+    "price": ("Price", "Prix", "Preis"),
+    "price_hint": ("Put the price of one item here (e.g. 3 emeralds)", "Placez ici le prix d'un objet (ex. 3 émeraudes)", "Preis pro Gegenstand hier ablegen (z. B. 3 Smaragde)"),
+    "earnings": ("Earnings", "Recettes", "Einnahmen"),
+    "status.idle": ("Idle", "En attente", "Bereit"),
+    "status.idle.hint": ("Add the ingredients of a recipe (click the arrow with JEI to see them)", "Ajoutez les ingrédients d'une recette (cliquez sur la flèche avec JEI)", "Zutaten eines Rezepts einlegen (mit JEI auf den Pfeil klicken)"),
+    "status.working": ("Working", "En marche", "Läuft"),
+    "status.working.hint": ("Everything is fine", "Tout va bien", "Alles in Ordnung"),
+    "status.no_power": ("No power", "Pas d'énergie", "Keine Energie"),
+    "status.no_power.hint": ("Connect a generator, a battery or any FE source", "Branchez un générateur, une batterie ou toute source de FE", "Generator, Batterie oder FE-Quelle anschließen"),
+    "status.no_heat": ("Needs heat", "Chaleur requise", "Braucht Hitze"),
+    "status.no_heat.hint": ("Place a fire, lit campfire, lava or magma under the block", "Placez un feu, un feu de camp allumé, de la lave ou du magma sous le bloc", "Feuer, Lagerfeuer, Lava oder Magma unter den Block setzen"),
+    "status.no_sun": ("Needs sun", "Soleil requis", "Braucht Sonne"),
+    "status.no_sun.hint": ("Works by day, without rain, under open sky", "Fonctionne le jour, sans pluie, à ciel ouvert", "Arbeitet tagsüber, ohne Regen, unter freiem Himmel"),
+    "status.redstone": ("Redstone off", "Redstone : arrêt", "Redstone: aus"),
+    "status.redstone.hint": ("Change the redstone mode in the side panel", "Changez le mode redstone dans le panneau latéral", "Redstone-Modus im Seitenfeld ändern"),
+    "status.output_full": ("Output full", "Sortie pleine", "Ausgabe voll"),
+    "status.output_full.hint": ("Take the products out", "Retirez les produits", "Produkte entnehmen"),
+    "status.crank": ("Work by hand", "À actionner", "Von Hand"),
+    "status.crank.hint": ("Click the crank button (or sneak + right-click the block)", "Cliquez sur la manivelle (ou accroupi + clic droit sur le bloc)", "Kurbel klicken (oder Schleichen + Rechtsklick auf den Block)"),
+    "status.no_fuel": ("No fuel", "Sans combustible", "Kein Brennstoff"),
+    "status.no_fuel.hint": ("Coal, wood or dried tobacco stalks", "Charbon, bois ou tiges de tabac séchées", "Kohle, Holz oder getrocknete Tabakstängel"),
+    "status.energy_full": ("Full", "Plein", "Voll"),
+    "status.energy_full.hint": ("Energy buffer full: connect machines or a battery", "Réserve pleine : branchez des machines ou une batterie", "Speicher voll: Maschinen oder Batterie anschließen"),
+    "status.aging": ("Aging", "Vieillit", "Reift"),
+    "status.aging.hint": ("Time passes even while the chunk is unloaded", "Le temps compte même chunk déchargé", "Die Zeit läuft auch bei entladenem Chunk"),
+    "status.too_dry": ("Too dry", "Trop sec", "Zu trocken"),
+    "status.too_dry.hint": ("Power it with FE or put a wet sponge in the sponge slot", "Alimentez en FE ou placez une éponge mouillée", "Mit FE versorgen oder nassen Schwamm einlegen"),
 }
 for k, v in G.items():
     t(f"gui.tobacco.{k}", *v)
@@ -192,6 +255,36 @@ for aid, a in ADVANCEMENTS.items():
     t(f"advancements.tobacco.{aid}.title", *a["title"])
     t(f"advancements.tobacco.{aid}.description", *a["desc"])
 
+# ------------------------------------------------------------------ quest book
+for qid, q in QUESTS.items():
+    t(f"quest.tobacco.{qid}.title", *q["title"])
+    t(f"quest.tobacco.{qid}.description", *q["desc"])
+t("item.tobacco.quest_book.tooltip", "Quests, tasks and rewards. Use to open.", "Quêtes, tâches et récompenses. Utiliser pour ouvrir.",
+  "Quests, Aufgaben und Belohnungen. Zum Öffnen benutzen.")
+for cid, (_icon, *names) in QUEST_CHAPTERS.items():
+    t(f"quest.tobacco.chapter.{cid}", *names)
+for k, v in {
+    "title": ("Quest Book", "Carnet de quêtes", "Questbuch"),
+    "tasks": ("Tasks", "Tâches", "Aufgaben"),
+    "rewards": ("Rewards", "Récompenses", "Belohnungen"),
+    "requires": ("Complete first:", "Terminez d'abord :", "Zuerst abschließen:"),
+    "claim": ("Claim", "Réclamer", "Abholen"),
+    "claimed": ("Claimed", "Réclamée", "Abgeholt"),
+    "in_progress": ("In progress", "En cours", "In Arbeit"),
+    "locked": ("Locked", "Verrouillée", "Gesperrt"),
+    "ready": ("Ready to claim!", "Prête à réclamer !", "Bereit zum Abholen!"),
+    "advancement": ("Advancement: %s", "Progrès : %s", "Fortschritt: %s"),
+    "have": ("Have %2$s× %1$s", "Avoir %2$s× %1$s", "Besitze %2$s× %1$s"),
+    "deliver": ("Hand in %2$s× %1$s", "Remettre %2$s× %1$s", "Gib %2$s× %1$s ab"),
+    "xp": ("%s XP", "%s XP", "%s EP"),
+    "progress": ("%s/%s quests", "%s/%s quêtes", "%s/%s Quests"),
+    "empty": ("No quests in this chapter.", "Aucune quête dans ce chapitre.", "Keine Quests in diesem Kapitel."),
+    "claimed_message": ("Quest complete: %s", "Quête terminée : %s", "Quest abgeschlossen: %s"),
+    "ready_message": ("A quest is ready to claim in your quest book: %s", "Une quête est prête dans votre carnet : %s",
+                      "Eine Quest in deinem Questbuch ist bereit: %s"),
+}.items():
+    t(f"quest.tobacco.ui.{k}", *v)
+
 # ------------------------------------------------------------------ config
 CFG = {
     "tobacco": ("Tobacco", "Tabac", "Tabak"), "alcohol": ("Alcohol", "Alcool", "Alkohol"),
@@ -208,6 +301,7 @@ CFG = {
     "drying_time": ("Drying time (ticks)", "Temps de séchage (ticks)", "Trocknungszeit (Ticks)"),
     "rain_mold_seconds": ("Rain exposure before mold (seconds)", "Pluie avant moisissure (secondes)", "Regen bis Schimmel (Sekunden)"),
     "fe_cost_multiplier": ("FE cost multiplier", "Multiplicateur de coût FE", "FE-Kostenmultiplikator"),
+    "give_quest_book": ("Give a quest book on first join", "Donner un carnet de quêtes à la première connexion", "Questbuch beim ersten Beitritt geben"),
     "alcohol_enabled": ("Alcohol branch", "Filière alcool", "Alkoholzweig"),
     "alcohol_addiction_enabled": ("Alcohol dependency", "Dépendance à l'alcool", "Alkoholabhängigkeit"),
     "liver_health_enabled": ("Liver health", "Santé du foie", "Lebergesundheit"),

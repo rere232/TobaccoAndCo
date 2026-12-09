@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 17,
+  "icon": "tobacco:crimson_seeds",
+  "tasks": [
+    {
+      "advancement": "tobacco:otherworldly"
+    }
+  ],
+  "requires": [
+    "tobacco:seed_bank"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:ender_pearl",
+        "count": 4
+      }
+    ],
+    "xp": 100
+  }
+}

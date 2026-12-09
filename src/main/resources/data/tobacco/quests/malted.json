@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 4,
+  "icon": "tobacco:malt",
+  "tasks": [
+    {
+      "advancement": "tobacco:malted"
+    }
+  ],
+  "requires": [
+    "tobacco:yeast"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:hops",
+        "count": 8
+      }
+    ],
+    "xp": 20
+  }
+}

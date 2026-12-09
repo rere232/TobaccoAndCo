@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 16,
+  "icon": "tobacco:nether_aging_barrel",
+  "tasks": [
+    {
+      "advancement": "tobacco:cooper"
+    }
+  ],
+  "requires": [
+    "tobacco:barrel_bound"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:emerald",
+        "count": 8
+      }
+    ],
+    "xp": 100
+  }
+}

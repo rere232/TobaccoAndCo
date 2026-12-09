@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 3,
+  "icon": "tobacco:cider",
+  "tasks": [
+    {
+      "advancement": "tobacco:orchard_fresh"
+    }
+  ],
+  "requires": [
+    "tobacco:yeast"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:apple",
+        "count": 8
+      }
+    ],
+    "xp": 20
+  }
+}

@@ -58,7 +58,7 @@ s.put(13, 2, 0x8A6A3A)
 s.outline(0x3A2A18)
 item("tobacco_stalk", s)
 item("ash", pile(0x8E8E8E, seed=11, height=4))
-item("cigarette_butt", cigarette(length=4, ember=None, tip_len=3, paper=0xD8D2C4))
+item("cigarette_butt", cigarette(length=5, ember=None, tip_len=3, paper=0xEDE6D6))
 s = Sprite()
 for (cx, cy, r) in ((6, 10, 3.2), (10, 8, 3.0), (8, 5, 2.6)):
     s.ellipse(cx, cy, r, r * 0.8, 0x4FB06A)
@@ -106,13 +106,13 @@ for mod, col in (("speed_module", 0xD94A3A), ("efficiency_module", 0x3AA84A)):
     item(mod, s.outline(0x101010))
 
 # =================================================================== tobacco products
-item("rolled_cigarette", cigarette())
-item("bidi", cigarette(paper=0x8A6A3A, tip=0x6A4A24, tip_len=0, length=10, band=0xD94A3A))
-item("unfiltered_cigarette", cigarette(tip=0xF3EEE2, tip_len=0))
-item("factory_cigarette", cigarette(tip=0xE09A3A, tip_len=4))
-item("menthol_cigarette", cigarette(tip=0xE8F0E8, tip_len=4, band=0x3AB86A))
-item("slim_cigarette", cigarette(length=13, thick=1, tip=0xF0E0D0, tip_len=4))
-item("crimson_cigarette", cigarette(paper=0x9E2A2A, tip=0x3A1A1A, ember=0xFFB040))
+item("rolled_cigarette", cigarette(paper=0xF7F0DC, tip=0xE6C48A, tip_len=2, speckle=False))
+item("bidi", cigarette(paper=0x8A6A3A, tip=0x6A4A24, tip_len=0, length=10, band=0xD94A3A, speckle=False))
+item("unfiltered_cigarette", cigarette(tip=0x8A5A2A, tip_len=1, speckle=False))
+item("factory_cigarette", cigarette(tip=0xE0903A, tip_len=4))
+item("menthol_cigarette", cigarette(tip=0xF4FBF6, tip_len=4, band=0x2EC46A, speckle=False))
+item("slim_cigarette", cigarette(length=12, thick=2, tip=0xF2E2C8, tip_len=4, band=0xD4AF37, speckle=False))
+item("crimson_cigarette", cigarette(paper=0xC0303A, tip=0x3A1A1A, ember=0xFFB040, speckle=False))
 item("cigarillo", cigar(0x6A4024, None, length=9))
 item("classic_cigar", cigar(0x7A4A24, 0xC0392B))
 item("unaged_cigar", cigar(0x6E6A30, None))
@@ -245,6 +245,7 @@ s.line(2, 14, 6, 9, 0x3A2414, width=2)
 item("magnifier", s)
 item("withdrawal_notebook", book(0x3A7A4A))
 item("sobriety_notebook", book(0x3A5A9A))
+item("quest_book", book(0x8A2E1E, 0xE8C060))
 
 # =================================================================== alcohol ingredients
 item("barley_seeds", grains(0xC8A860, SEED_POS))
@@ -493,7 +494,18 @@ s.rect(0, 0, 15, 0, 0x8A9096)
 s.rect(0, 15, 15, 15, 0x8A9096)
 block("liquid_tank_side", s)
 block("liquid_tank_top", metal_panel(0x9AA0A6, 9))
-block("copper_cable", metal_panel(0xD07A3A, 11, rivets=False))
+# insulated copper cable: dark rubber sheath with copper bands
+s = Sprite()
+for y in range(16):
+    for x in range(16):
+        c = 0x2E2A28 if (x + y) % 5 else 0x3A3532
+        if x in (0, 15) or y in (0, 15):
+            c = 0x1E1A18
+        s.put(x, y, c)
+for y in (3, 4, 11, 12):
+    for x in range(1, 15):
+        s.put(x, y, 0xD07A3A if y in (3, 11) else 0x9A5226)
+block("copper_cable", s)
 s = stone_tex(0x9A9A9A, 6)
 s.rect(2, 2, 13, 13, 0xE8ECEE)
 s.noise(0.08, 2)
@@ -617,3 +629,110 @@ s = Sprite()
 s.rect(0, 0, 15, 15, 0x8A8A8A)
 s.noise(0.3, 7)
 block("cigar_ash", s)
+
+
+# =================================================================== shared part materials for the Blockbench machine models
+def brushed(base, seed, streak=0.04):
+    rnd = random.Random(seed)
+    sp = Sprite()
+    for y in range(16):
+        row = 1 + rnd.uniform(-streak, streak)
+        for x in range(16):
+            sp.put(x, y, shade(base, row * (0.97 + 0.05 * rnd.random())))
+    return sp
+
+
+block("part_steel", brushed(0xA4ABB2, 101))
+block("part_dark_steel", brushed(0x3E444A, 102))
+block("part_brass", brushed(0xC8A040, 103, 0.08))
+s = brushed(0xC0703A, 104, 0.02)
+s.noise(0.06, 104)
+block("part_copper", s)
+s = brushed(0x8A5A3A, 105, 0.1)
+rnd = random.Random(105)
+for _ in range(40):
+    s.put(rnd.randrange(16), rnd.randrange(16), rnd.choice((0xA0522D, 0x6B3A1E, 0x5A6A5A, 0xB06030)))
+block("part_rust", s)
+block("part_wood", planks(0x9C7040, 106))
+block("part_wood_dark", planks(0x5A3A1E, 107))
+block("part_wood_light", planks(0xC8A070, 108))
+# glass (cutout): opaque frame-less pane with glints; the centre stays see-through
+s = Sprite()
+for y in range(16):
+    for x in range(16):
+        if x in (0, 15) or y in (0, 15):
+            s.put(x, y, (200, 230, 240, 255))
+for k in range(4):
+    s.put(3 + k, 9 - k, (235, 250, 255, 255))
+    s.put(5 + k, 12 - k, (220, 242, 250, 255))
+block("part_glass", s)
+s = Sprite()
+for y in range(16):
+    for x in range(16):
+        s.put(x, y, 0x2A2A2A if (x // 2) % 2 else 0x1E1E1E)
+block("part_rubber", s)
+s = Sprite()
+s.rect(0, 0, 15, 15, 0x10241A)
+for y in (3, 6, 9, 12):
+    for x in range(2, 14):
+        if (x * 7 + y) % 5:
+            s.put(x, y, 0x5AE08A)
+block("part_screen", s)
+s = brushed(0xE6E2DA, 109, 0.02)
+rnd = random.Random(109)
+x, y = 0, 3
+for _ in range(24):
+    s.put(x % 16, y % 16, 0xB8B2A8)
+    x += 1
+    y += rnd.choice((-1, 0, 1))
+block("part_marble", s)
+s = brushed(0x2E5A3A, 110, 0.03)
+s.noise(0.05, 110)
+block("part_felt", s)
+for nm, col in (("part_bottle_green", 0x2E6A3A), ("part_bottle_amber", 0x8A4A1A)):
+    s = Sprite()
+    for y in range(16):
+        for x in range(16):
+            s.put(x, y, shade(col, 1.35 if x in (3, 4) else 0.8 if x > 11 else 1.0))
+    block(nm, s)
+s = Sprite()
+s.rect(0, 0, 15, 15, 0xF2EEE4)
+s.rect(0, 0, 15, 4, 0xC0392B)
+s.rect(4, 8, 11, 11, 0xD4AF37)
+block("part_pack", s)
+s = Sprite()
+s.rect(0, 0, 15, 15, 0x6A4A2A)
+rnd = random.Random(111)
+for _ in range(28):
+    x, y = rnd.randrange(16), rnd.randrange(16)
+    s.put(x, y, 0x8AC04A)
+    s.put(x, y - 1, 0xB0E070)
+block("part_sprouts", s)
+s = stone_tex(0xE8ECEE, 112)
+block("part_salt", s)
+s = Sprite()
+s.rect(0, 0, 15, 15, 0xD03A2A)
+s.rect(1, 1, 14, 14, 0xFF6A4A)
+s.rect(4, 4, 11, 11, 0xFFD0B0)
+block("part_led_red", s)
+s = Sprite()
+s.rect(0, 0, 15, 15, 0x2A9A3A)
+s.rect(1, 1, 14, 14, 0x5AE06A)
+s.rect(4, 4, 11, 11, 0xC0FFC8)
+block("part_led_green", s)
+s = stone_tex(0xC8B8A0, 113)
+for x in range(16):
+    s.put(x, 0, 0xA89880)
+block("part_ceramic", s)
+s = Sprite()
+s.rect(0, 0, 15, 15, 0x3A3A3E)
+for y in range(1, 15, 3):
+    s.rect(1, y, 14, y, 0x5A5A60)
+block("part_vent", s)
+for nm, col in (("part_water", 0x3A6ED8), ("part_liquid_amber", 0xC27A2E), ("part_liquid_green", 0x5AB06A)):
+    s = Sprite()
+    rnd = random.Random(len(nm) * 31)
+    for y in range(16):
+        for x in range(16):
+            s.put(x, y, shade(col, 1.2 if y < 2 else 0.95 + 0.08 * rnd.random()))
+    block(nm, s)

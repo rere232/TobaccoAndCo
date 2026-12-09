@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 3,
+  "icon": "tobacco:rolled_cigarette",
+  "tasks": [
+    {
+      "advancement": "tobacco:roll_your_own"
+    }
+  ],
+  "requires": [
+    "tobacco:out_to_dry"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:lighter",
+        "count": 1
+      }
+    ],
+    "xp": 20
+  }
+}

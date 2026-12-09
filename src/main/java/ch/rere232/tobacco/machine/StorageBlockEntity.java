@@ -55,13 +55,19 @@ public class StorageBlockEntity extends MachineBlockEntity {
         long elapsed = now - lastUpdate;
         lastUpdate = now;
 
-        if (humidor()) tickHumidor(elapsed);
-        else if (cellar()) {
-            if (energy != null && energy.consume(energyCost() * (int) elapsed)) ageAll(elapsed * 3 / 2, null);
+        if (humidor()) {
+            tickHumidor(elapsed);
+            status = active ? Status.AGING : Status.TOO_DRY;
+        } else if (cellar()) {
+            boolean powered = energy != null && energy.consume(energyCost() * (int) elapsed);
+            if (powered) ageAll(elapsed * 3 / 2, null);
+            else active = false;
+            status = !powered ? Status.NO_POWER : active ? Status.AGING : Status.IDLE;
             checkCellarMaster();
         } else {
             // barrels: elapsed includes time spent unloaded (lastUpdate is saved)
             ageAll(elapsed, wood());
+            status = active ? Status.AGING : Status.IDLE;
         }
     }
 

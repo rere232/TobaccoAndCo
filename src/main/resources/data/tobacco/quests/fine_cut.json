@@ -1,0 +1,24 @@
+{
+  "chapter": "tobacco",
+  "order": 6,
+  "icon": "tobacco:chopped_tobacco",
+  "tasks": [
+    {
+      "item": "tobacco:chopped_tobacco",
+      "count": 16,
+      "consume": false
+    }
+  ],
+  "requires": [
+    "tobacco:patience"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:rolling_paper",
+        "count": 16
+      }
+    ],
+    "xp": 30
+  }
+}

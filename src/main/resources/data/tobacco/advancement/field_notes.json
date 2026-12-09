@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:quest_book"
+    },
+    "title": {
+      "translate": "advancements.tobacco.field_notes.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.field_notes.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:quest_book"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:root"
+}

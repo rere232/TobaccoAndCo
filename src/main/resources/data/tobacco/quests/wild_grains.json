@@ -1,0 +1,21 @@
+{
+  "chapter": "cellar",
+  "order": 0,
+  "icon": "tobacco:barley",
+  "tasks": [
+    {
+      "item": "tobacco:barley",
+      "count": 8,
+      "consume": false
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:glass_bottle",
+        "count": 8
+      }
+    ],
+    "xp": 10
+  }
+}

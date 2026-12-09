@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:crimson_seeds"
+    },
+    "title": {
+      "translate": "advancements.tobacco.otherworldly.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.otherworldly.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:crimson_seeds",
+              "tobacco:chorus_seeds"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:seed_bank"
+}

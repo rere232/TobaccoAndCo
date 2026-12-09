@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 6,
+  "icon": "tobacco:sake",
+  "tasks": [
+    {
+      "advancement": "tobacco:rice_wine"
+    }
+  ],
+  "requires": [
+    "tobacco:malted"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:shot_glass",
+        "count": 4
+      }
+    ],
+    "xp": 40
+  }
+}

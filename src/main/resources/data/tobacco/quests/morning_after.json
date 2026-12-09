@@ -1,0 +1,19 @@
+{
+  "chapter": "wellbeing",
+  "order": 6,
+  "icon": "minecraft:mushroom_stew",
+  "tasks": [
+    {
+      "advancement": "tobacco:rough_morning"
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:bread",
+        "count": 6
+      }
+    ],
+    "xp": 10
+  }
+}

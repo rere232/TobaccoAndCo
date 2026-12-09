@@ -57,10 +57,19 @@ public class MachineBlockEntity extends BlockEntity implements MenuProvider {
         boolean out() { return this == OUTPUT || this == BOTH; }
     }
 
+    /** Shown on the machine screen: what the machine is doing, or why it is stalled. */
+    public enum Status {
+        NONE, IDLE, WORKING, NO_POWER, NO_HEAT, NO_SUN, REDSTONE, OUTPUT_FULL, CRANK, NO_FUEL, ENERGY_FULL, AGING, TOO_DRY;
+
+        public String key() {
+            return name().toLowerCase(java.util.Locale.ROOT);
+        }
+    }
+
     public static final int BUTTON_REDSTONE = 0;
     public static final int BUTTON_FACE_BASE = 1; // 1..6
     public static final int BUTTON_CRANK = 10;
-    public static final int DATA_SIZE = 12;
+    public static final int DATA_SIZE = 13;
 
     protected final MachineSpec spec;
     protected final ItemStackHandler items;
@@ -73,6 +82,7 @@ public class MachineBlockEntity extends BlockEntity implements MenuProvider {
     protected boolean dirty = true;
     @Nullable protected RecipeHolder<ProcessingRecipe> current;
     protected boolean active;
+    protected Status status = Status.NONE;
     /** True while every input of the current batch arrived through automation (hoppers, pipes). */
     protected boolean automated = true;
     @Nullable protected UUID owner;
@@ -124,6 +134,7 @@ public class MachineBlockEntity extends BlockEntity implements MenuProvider {
                 case 9 -> extraData(0);
                 case 10 -> extraData(1);
                 case 11 -> active ? 1 : 0;
+                case 12 -> status.ordinal();
                 default -> 0;
             };
         }
@@ -328,6 +339,17 @@ public class MachineBlockEntity extends BlockEntity implements MenuProvider {
         };
     }
 
+    /** Why {@link #autoRate()} returned 0 although a recipe is ready. */
+    protected Status stallReason() {
+        return switch (spec.power()) {
+            case MANUAL, MANUAL_OR_POWER -> Status.CRANK;
+            case POWERED -> Status.NO_POWER;
+            case FIRE_OR_POWER -> Status.NO_HEAT;
+            case SUN, SUN_OR_POWER -> Status.NO_SUN;
+            case PASSIVE -> Status.IDLE;
+        };
+    }
+
     private boolean usePower() {
         return energy != null && energy.consume(energyCost());
     }
@@ -339,14 +361,23 @@ public class MachineBlockEntity extends BlockEntity implements MenuProvider {
     protected void tickServer() {
         boolean wasActive = active;
         active = false;
-        if (redstoneAllows()) {
+        if (!redstoneAllows()) {
+            status = Status.REDSTONE;
+        } else {
             if (dirty) refreshRecipe();
-            if (current != null && canOutput(current.value())) {
+            if (current == null) {
+                status = Status.IDLE;
+            } else if (!canOutput(current.value())) {
+                status = Status.OUTPUT_FULL;
+            } else {
                 float rate = autoRate();
                 if (rate > 0) {
+                    status = Status.WORKING;
                     progress += rate;
                     active = true;
                     if (progress >= maxProgress) craft();
+                } else {
+                    status = stallReason();
                 }
             }
         }

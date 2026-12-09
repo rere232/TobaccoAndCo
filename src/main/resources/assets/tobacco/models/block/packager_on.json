@@ -1,8 +1,6 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "tobacco:block/packager",
   "textures": {
-    "front": "tobacco:block/packager_front_on",
-    "side": "tobacco:block/packager_side",
-    "top": "tobacco:block/packager_top"
+    "0": "tobacco:block/packager_front_on"
   }
 }

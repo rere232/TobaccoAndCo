@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:wooden_pipe"
+    },
+    "title": {
+      "translate": "advancements.tobacco.pipe_dream.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.pipe_dream.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tobacco:bamboo_pipe",
+              "tobacco:wooden_pipe",
+              "tobacco:meerschaum_pipe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:fermented_patience"
+}

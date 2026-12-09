@@ -1,8 +1,6 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "tobacco:block/wine_cellar",
   "textures": {
-    "front": "tobacco:block/wine_cellar_front_on",
-    "side": "tobacco:block/wine_cellar_side",
-    "top": "tobacco:block/wine_cellar_top"
+    "0": "tobacco:block/wine_cellar_front_on"
   }
 }

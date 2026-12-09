@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 18,
+  "icon": "tobacco:vintage_cigar",
+  "tasks": [
+    {
+      "advancement": "tobacco:vintage"
+    }
+  ],
+  "requires": [
+    "tobacco:luxury"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "minecraft:diamond",
+        "count": 3
+      }
+    ],
+    "xp": 200
+  }
+}

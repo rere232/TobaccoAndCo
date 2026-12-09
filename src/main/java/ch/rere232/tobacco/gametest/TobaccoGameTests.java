@@ -125,7 +125,7 @@ public class TobaccoGameTests {
         }
         long advancements = helper.getLevel().getServer().getAdvancements().getAllAdvancements().stream()
                 .filter(a -> a.id().getNamespace().equals(TobaccoMod.MODID)).count();
-        helper.assertTrue(advancements == 54, "Expected 54 advancements, got " + advancements);
+        helper.assertTrue(advancements == 78, "Expected 78 advancements, got " + advancements);
         helper.succeed();
     }
 
@@ -361,6 +361,57 @@ public class TobaccoGameTests {
         helper.assertTrue(aged.is(ModItems.drink("single_malt")) && aged.get(ModDataComponents.BARREL_WOOD.get()) == BarrelWood.OAK, "20 days: single malt, got " + aged);
         ItemStack cigar = AgingRules.ageCigar(new ItemStack(ModItems.UNAGED_CIGAR.get()), 3 * AgingRules.DAY);
         helper.assertTrue(cigar.is(ModItems.LUXURY_CIGAR.get()), "3 days of humidor: luxury cigar, got " + cigar);
+        helper.succeed();
+    }
+
+    // ------------------------------------------------------------------ quest book & advancements
+
+    private static void award(ServerPlayer player, String advancement) {
+        var holder = player.server.getAdvancements().get(TobaccoMod.id(advancement));
+        if (holder == null) throw new IllegalStateException("Missing advancement " + advancement);
+        for (String c : holder.value().criteria().keySet()) player.getAdvancements().award(holder, c);
+    }
+
+    @GameTest(template = EMPTY)
+    public static void questsAndAdvancementsLoad(GameTestHelper helper) {
+        var server = helper.getLevel().getServer();
+        long advancements = server.getAdvancements().getAllAdvancements().stream()
+                .filter(h -> h.id().getNamespace().equals(TobaccoMod.MODID)).count();
+        helper.assertTrue(advancements == 78, "Expected 78 advancements, got " + advancements);
+        var quests = ch.rere232.tobacco.quest.QuestManager.INSTANCE.all();
+        helper.assertTrue(quests.size() == 47, "Expected 47 quests, got " + quests.size());
+        helper.assertTrue(ch.rere232.tobacco.quest.QuestManager.INSTANCE.chapters().equals(List.of("tobacco", "cellar", "wellbeing")),
+                "Unexpected chapters " + ch.rere232.tobacco.quest.QuestManager.INSTANCE.chapters());
+        for (var e : quests.entrySet()) {
+            for (ResourceLocation r : e.getValue().requires())
+                helper.assertTrue(quests.containsKey(r), e.getKey() + " requires unknown quest " + r);
+            for (var t : e.getValue().tasks())
+                t.advancement().ifPresent(a -> helper.assertTrue(server.getAdvancements().get(a) != null, e.getKey() + " uses unknown advancement " + a));
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = EMPTY)
+    public static void questHandInAndClaim(GameTestHelper helper) {
+        ServerPlayer player = helper.makeMockServerPlayerInLevel();
+        var qs = ch.rere232.tobacco.quest.QuestManager.INSTANCE;
+        ResourceLocation id = TobaccoMod.id("out_to_dry");
+        var quest = qs.get(id);
+        helper.assertTrue(ch.rere232.tobacco.quest.QuestSystem.state(player, id, quest) == ch.rere232.tobacco.network.QuestBookPayload.State.LOCKED,
+                "out_to_dry must be locked before the first harvest");
+        award(player, "root");
+        award(player, "green_thumb");
+        helper.assertTrue(ch.rere232.tobacco.quest.QuestSystem.state(player, id, quest) == ch.rere232.tobacco.network.QuestBookPayload.State.ACTIVE,
+                "out_to_dry should be active once first_harvest is done");
+        player.getInventory().add(new ItemStack(ModItems.DRIED_TOBACCO_LEAF.get(), 10));
+        helper.assertTrue(ch.rere232.tobacco.quest.QuestSystem.state(player, id, quest) == ch.rere232.tobacco.network.QuestBookPayload.State.READY,
+                "out_to_dry should be ready with 10 dried leaves");
+        ch.rere232.tobacco.quest.QuestSystem.claim(player, id);
+        helper.assertTrue(player.getInventory().countItem(ModItems.DRIED_TOBACCO_LEAF.get()) == 2, "8 leaves must be handed in, 2 kept");
+        helper.assertTrue(player.getInventory().countItem(ModItems.MATCHES.get()) == 8, "Reward: 8 matches");
+        helper.assertTrue(player.getData(ModAttachments.STATS).questClaimed(id.toString()), "Quest must be marked claimed");
+        ch.rere232.tobacco.quest.QuestSystem.claim(player, id);
+        helper.assertTrue(player.getInventory().countItem(ModItems.MATCHES.get()) == 8, "A quest can only be claimed once");
         helper.succeed();
     }
 }

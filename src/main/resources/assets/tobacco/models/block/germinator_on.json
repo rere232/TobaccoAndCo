@@ -1,8 +1,6 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "tobacco:block/germinator",
   "textures": {
-    "front": "tobacco:block/germinator_front_on",
-    "side": "tobacco:block/germinator_side",
-    "top": "tobacco:block/germinator_top"
+    "0": "tobacco:block/germinator_front_on"
   }
 }

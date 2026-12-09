@@ -164,32 +164,6 @@ for bid, (en, fr, de, kind, mat) in C.BLOCKS.items():
     if kind != "trellis":
         item_model(bid, {"parent": ns(f"block/{bid}")})
 
-simple_block("mortar", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/mortar"), "s": ns("block/mortar"), "w": ns("block/rolling_table_bottom")},
-                        "elements": [box([4, 0, 4], [12, 5, 12], "#s"), box([5, 5, 5], [11, 6, 11], "#s", ("north", "south", "east", "west")),
-                                     {"from": [8, 3, 7], "to": [10, 11, 9], "rotation": {"angle": 22.5, "axis": "z", "origin": [9, 3, 8]},
-                                      "faces": {f: {"texture": "#w"} for f in ("north", "south", "east", "west", "up")}}]}, "machine")
-simple_block("salt_pan", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/salt_pan"), "s": ns("block/salt_pan"), "t": ns("block/salt_pan_top")},
-                          "elements": [box([0, 0, 0], [16, 4, 16], "#s", ("north", "south", "east", "west", "down")), box([0, 0, 0], [16, 3.5, 16], "#t", ("up",))]}, "machine")
-simple_block("vape_charger", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/vape_charger"), "s": ns("block/vape_charger")},
-                              "elements": [box([3, 0, 3], [13, 4, 13], "#s"), box([6, 4, 6], [10, 6, 10], "#s")]}, "machine")
-simple_block("ashtray", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/ashtray"), "s": ns("block/ashtray"), "a": ns("block/ashtray_inside")},
-                         "elements": [box([4, 0, 4], [12, 1, 12], "#s"), box([4, 1, 4], [12, 3, 5], "#s"), box([4, 1, 11], [12, 3, 12], "#s"),
-                                      box([4, 1, 5], [5, 3, 11], "#s"), box([11, 1, 5], [12, 3, 11], "#s"), box([5, 1, 5], [11, 1.5, 11], "#a", ("up",))]})
-simple_block("hookah", {"parent": "minecraft:block/block", "render_type": "minecraft:translucent",
-                        "textures": {"particle": ns("block/hookah_metal"), "g": ns("block/hookah_glass"), "m": ns("block/hookah_metal")},
-                        "elements": [box([4, 0, 4], [12, 6, 12], "#g"), box([7, 6, 7], [9, 14, 9], "#m"), box([5, 14, 5], [11, 16, 11], "#m"),
-                                     box([6, 9, 6], [10, 10, 10], "#m")]})
-keg_faces = {"north": {"texture": "#s"}, "south": {"texture": "#s"}, "east": {"texture": "#s"}, "west": {"texture": "#s"}, "up": {"texture": "#t"}, "down": {"texture": "#t"}}
-simple_block("keg", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/keg_side"), "s": ns("block/keg_side"), "t": ns("block/keg_top")},
-                     "elements": [{"from": [2, 0, 2], "to": [14, 14, 14], "faces": keg_faces}, box([7, 4, 0.5], [9, 6, 2], "#s")]})
-item_model("keg", {"parent": ns("block/keg")})
-simple_block("liquid_tank", {"parent": "minecraft:block/block", "render_type": "minecraft:translucent",
-                             "textures": {"particle": ns("block/liquid_tank_top"), "s": ns("block/liquid_tank_side"), "t": ns("block/liquid_tank_top")},
-                             "elements": [{"from": [1, 0, 1], "to": [15, 16, 15], "faces": keg_faces}]})
-simple_block("no_smoking_sign", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/no_smoking_sign"), "s": ns("block/no_smoking_sign"),
-                                                                                 "p": ns("block/rolling_table_bottom")},
-                                 "elements": [box([7.5, 0, 7.5], [8.5, 8, 8.5], "#p"),
-                                              {"from": [2, 6, 7], "to": [14, 16, 8], "faces": {"north": {"texture": "#s"}, "south": {"texture": "#s"}}}]}, "facing")
 model("copper_cable_core", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/copper_cable"), "c": ns("block/copper_cable")},
                             "elements": [box([6, 6, 6], [10, 10, 10], "#c")]})
 model("copper_cable_arm", {"parent": "minecraft:block/block", "textures": {"particle": ns("block/copper_cable"), "c": ns("block/copper_cable")},
@@ -219,7 +193,9 @@ for i in ("e_cigarette", "cigarette_holder", "golden_cigarette_holder", "shaker"
 
 # ================================================================ Blockbench models (tools/models/*.json)
 BB_MACHINES = ["pot_still", "distillation_column", "brew_kettle", "combustion_generator", "cigarette_machine", "screw_press", "chopper",
-               "fermentation_barrel", "wooden_vat", "humidor", "beer_tap", "drying_shed", "steel_vat", "extraction_still", "hydraulic_press"]
+               "fermentation_barrel", "wooden_vat", "humidor", "beer_tap", "drying_shed", "steel_vat", "extraction_still", "hydraulic_press",
+               "snus_press", "flavor_infuser", "packager", "filler", "bottler", "germinator", "wine_cellar", "vending_machine", "battery",
+               "mortar", "salt_pan", "vape_charger"]
 
 
 def bb_raw(name):
@@ -244,10 +220,24 @@ for name in BB_MACHINES:
     bb_machine(name)
 for wood in ("oak", "dark_oak", "cherry", "birch", "nether"):
     bb_machine(f"{wood}_aging_barrel", "aging_barrel", {"0": ns(f"block/{wood}_aging_barrel_side"), "1": ns(f"block/{wood}_aging_barrel_top")})
+# broken cigarette machine: facing only (no active state)
+bb_model("broken_cigarette_machine", "minecraft:cutout", "broken_cigarette_machine_side")
+facing_states("broken_cigarette_machine", ns("block/broken_cigarette_machine"))
+# workstations and furniture
+for st in ("pipe_workshop", "electronics_bench", "bar_counter", "tobacconist_counter"):
+    bb_model(st, "minecraft:cutout", f"{st}_side")
+    facing_states(st, ns(f"block/{st}"))
+bb_model("no_smoking_sign", "minecraft:cutout", "no_smoking_sign")
+facing_states("no_smoking_sign", ns("block/no_smoking_sign"))
+bb_model("ashtray", "minecraft:cutout", "ashtray")
+blockstate("ashtray", {"variants": {"": {"model": ns("block/ashtray")}}})
+bb_model("liquid_tank", "minecraft:translucent", "liquid_tank_top")
+blockstate("liquid_tank", {"variants": {"": {"model": ns("block/liquid_tank")}}})
 bb_model("hookah", "minecraft:translucent", "hookah_metal")
 blockstate("hookah", {"variants": {"": {"model": ns("block/hookah")}}})
 bb_model("keg", "minecraft:cutout", "keg_side")
 blockstate("keg", {"variants": {"": {"model": ns("block/keg")}}})
+item_model("keg", {"parent": ns("block/keg")})
 
 # Animated consumables (GeckoLib, Blockbench models in tools/models/geo/): GeckoLib in hand, flat sprite elsewhere
 STICK = {"thirdperson_righthand": {"rotation": [0, 90, 0], "translation": [0, 2, 1], "scale": [0.55, 0.55, 0.55]},

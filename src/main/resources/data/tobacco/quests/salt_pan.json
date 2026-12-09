@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 8,
+  "icon": "tobacco:salt",
+  "tasks": [
+    {
+      "advancement": "tobacco:salt_of_the_earth"
+    }
+  ],
+  "requires": [
+    "tobacco:patience"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:snus_box",
+        "count": 1
+      }
+    ],
+    "xp": 30
+  }
+}

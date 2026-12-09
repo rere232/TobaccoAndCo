@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "tobacco:no_smoking_sign"
+    },
+    "title": {
+      "translate": "advancements.tobacco.no_smoking.title"
+    },
+    "description": {
+      "translate": "advancements.tobacco.no_smoking.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "tobacco:no_smoking_sign"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "tobacco:first_puff"
+}

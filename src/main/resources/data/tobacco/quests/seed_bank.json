@@ -1,0 +1,22 @@
+{
+  "chapter": "tobacco",
+  "order": 4,
+  "icon": "tobacco:criollo_seeds",
+  "tasks": [
+    {
+      "advancement": "tobacco:seed_bank"
+    }
+  ],
+  "requires": [
+    "tobacco:first_harvest"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:magnifier",
+        "count": 1
+      }
+    ],
+    "xp": 50
+  }
+}

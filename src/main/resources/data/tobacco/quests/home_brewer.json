@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 5,
+  "icon": "tobacco:blonde_beer",
+  "tasks": [
+    {
+      "advancement": "tobacco:home_brewer"
+    }
+  ],
+  "requires": [
+    "tobacco:malted"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:keg",
+        "count": 1
+      }
+    ],
+    "xp": 40
+  }
+}

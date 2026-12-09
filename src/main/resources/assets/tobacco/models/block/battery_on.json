@@ -1,8 +1,6 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "tobacco:block/battery",
   "textures": {
-    "front": "tobacco:block/battery_front_on",
-    "side": "tobacco:block/battery_side",
-    "top": "tobacco:block/battery_top"
+    "0": "tobacco:block/battery_front_on"
   }
 }

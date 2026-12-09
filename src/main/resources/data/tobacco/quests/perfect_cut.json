@@ -1,0 +1,22 @@
+{
+  "chapter": "cellar",
+  "order": 9,
+  "icon": "tobacco:pot_still",
+  "tasks": [
+    {
+      "advancement": "tobacco:heart_of_run"
+    }
+  ],
+  "requires": [
+    "tobacco:winemaker"
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "tobacco:shot_glass",
+        "count": 4
+      }
+    ],
+    "xp": 60
+  }
+}

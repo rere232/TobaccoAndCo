@@ -58,10 +58,13 @@ public class ServiceBlockEntity extends MachineBlockEntity {
     protected void tickServer() {
         powered = energy != null && energy.consume(energyCost());
         active = powered;
+        status = powered ? Status.NONE : Status.NO_POWER;
         if (!powered || !kind().equals("vape_charger")) return;
         ItemStack vape = items.getStackInSlot(0);
+        status = Status.IDLE;
         if (!(vape.getItem() instanceof VapeItem v) || !v.rechargeable()) return;
         int charge = vape.getOrDefault(ModDataComponents.CHARGE.get(), 0);
+        status = charge < v.maxPuffs() ? Status.WORKING : Status.NONE;
         if (charge < v.maxPuffs()) {
             if (level.getGameTime() % 4 == 0) {
                 ItemStack copy = vape.copy();

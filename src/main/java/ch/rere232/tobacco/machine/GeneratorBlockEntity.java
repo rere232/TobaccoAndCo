@@ -47,6 +47,8 @@ public class GeneratorBlockEntity extends MachineBlockEntity {
             energy.set(energy.getEnergyStored() + FE_PER_TICK);
             setChanged();
         }
+        status = burn > 0 ? Status.WORKING : energy.getEnergyStored() >= energy.getMaxEnergyStored() ? Status.ENERGY_FULL
+                : !redstoneAllows() ? Status.REDSTONE : Status.NO_FUEL;
         pushEnergy(level, worldPosition, energy, 1000, null);
         if (wasActive != active) level.setBlock(worldPosition, getBlockState().setValue(MachineBlock.ACTIVE, active), 3);
     }
